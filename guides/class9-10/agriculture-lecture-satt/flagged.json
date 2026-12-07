@@ -2837,7 +2837,8 @@
   "source_file": "1. SSC Common Subjects/8. SSC Aggriculture/Board Question/Agricultural-2023.pdf",
   "board_name": "রাজশাহী",
   "board_year": 2023,
-  "verified_visual": false
+  "verified_visual": false,
+  "stimulus_image": "images/agriculture-lec-ch00-board-2023-063-stimulus.png"
  },
  {
   "id": "agriculture-lec-ch00-board-2023-064",
@@ -4147,7 +4148,8 @@
   "source_file": "1. SSC Common Subjects/8. SSC Aggriculture/Board Question/Agricultural-2023.pdf",
   "board_name": "কুমিল্লা",
   "board_year": 2023,
-  "verified_visual": false
+  "verified_visual": false,
+  "stimulus_image": "images/agriculture-lec-ch00-board-2023-092-stimulus.png"
  },
  {
   "id": "agriculture-lec-ch00-board-2023-093",
@@ -4207,7 +4209,8 @@
   "source_file": "1. SSC Common Subjects/8. SSC Aggriculture/Board Question/Agricultural-2023.pdf",
   "board_name": "কুমিল্লা",
   "board_year": 2023,
-  "verified_visual": false
+  "verified_visual": false,
+  "stimulus_image": "images/agriculture-lec-ch00-board-2023-093-stimulus.png"
  },
  {
   "id": "agriculture-lec-ch00-board-2023-094",
@@ -5892,7 +5895,8 @@
   "source_file": "1. SSC Common Subjects/8. SSC Aggriculture/Board Question/Agricultural-2023.pdf",
   "board_name": "যশোর",
   "board_year": 2023,
-  "verified_visual": false
+  "verified_visual": false,
+  "stimulus_image": "images/agriculture-lec-ch00-board-2023-129-stimulus.png"
  },
  {
   "id": "agriculture-lec-ch00-board-2023-130",
@@ -6720,7 +6724,7 @@
   "question_number": 16,
   "stimulus": "E বেলে মাটি F কাদা মাটি  নিচের চিত্রটি লক্ষ কর এবং ১৬ ও ১৭নং প্রশ্নের উত্তর দাও: গ. দোআঁশ মাটি ঘ. পলি মাটি",
   "options": null,
-  "answer_key": null,
+  "answer_key": "ঘ",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -6741,7 +6745,9 @@
   "source_file": "1. SSC Common Subjects/8. SSC Aggriculture/Board Question/Agricultural-2023.pdf",
   "board_name": "চট্টগ্রাম",
   "board_year": 2023,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "ঘ",
+  "stimulus_image": "images/agriculture-lec-ch00-board-2023-148-stimulus.png"
  },
  {
   "id": "agriculture-lec-ch00-board-2023-149",
@@ -6759,7 +6765,7 @@
   "question_number": 17,
   "stimulus": "E বেলে মাটি F কাদা মাটি  নিচের চিত্রটি লক্ষ কর এবং ১৬ ও ১৭নং প্রশ্নের উত্তর দাও: গ. দোআঁশ মাটি ঘ. পলি মাটি",
   "options": null,
-  "answer_key": null,
+  "answer_key": "ক",
   "answer_pointer": null,
   "guide_solution": "অপশনের কাঁচা লেখা (অক্ষর-চিহ্ন ছাড়া ছাপা): ক. বালাইনাশক ব্যবহার খ. কৃত্রিম সারের ব্যবহার",
   "explanation": null,
@@ -6780,7 +6786,9 @@
   "source_file": "1. SSC Common Subjects/8. SSC Aggriculture/Board Question/Agricultural-2023.pdf",
   "board_name": "চট্টগ্রাম",
   "board_year": 2023,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "ক",
+  "stimulus_image": "images/agriculture-lec-ch00-board-2023-148-stimulus.png"
  },
  {
   "id": "agriculture-lec-ch00-board-2023-150",
@@ -7342,7 +7350,8 @@
   "source_file": "1. SSC Common Subjects/8. SSC Aggriculture/Board Question/Agricultural-2023.pdf",
   "board_name": "চট্টগ্রাম",
   "board_year": 2023,
-  "verified_visual": false
+  "verified_visual": false,
+  "stimulus_image": "images/agriculture-lec-ch00-board-2023-161-stimulus.png"
  },
  {
   "id": "agriculture-lec-ch00-board-2023-162",
@@ -8921,7 +8930,8 @@
   "source_file": "1. SSC Common Subjects/8. SSC Aggriculture/Board Question/Agricultural-2023.pdf",
   "board_name": "সিলেট",
   "board_year": 2023,
-  "verified_visual": false
+  "verified_visual": false,
+  "stimulus_image": "images/agriculture-lec-ch00-board-2023-196-stimulus.png"
  },
  {
   "id": "agriculture-lec-ch00-board-2023-197",
@@ -8981,7 +8991,8 @@
   "source_file": "1. SSC Common Subjects/8. SSC Aggriculture/Board Question/Agricultural-2023.pdf",
   "board_name": "সিলেট",
   "board_year": 2023,
-  "verified_visual": false
+  "verified_visual": false,
+  "stimulus_image": "images/agriculture-lec-ch00-board-2023-197-stimulus.png"
  },
  {
   "id": "agriculture-lec-ch00-board-2023-198",
@@ -10396,7 +10407,8 @@
   "source_file": "1. SSC Common Subjects/8. SSC Aggriculture/Board Question/Agricultural-2023.pdf",
   "board_name": "বরিশাল",
   "board_year": 2023,
-  "verified_visual": false
+  "verified_visual": false,
+  "stimulus_image": "images/agriculture-lec-ch00-board-2023-228-stimulus.png"
  },
  {
   "id": "agriculture-lec-ch00-board-2023-229",
@@ -10576,7 +10588,8 @@
   "source_file": "1. SSC Common Subjects/8. SSC Aggriculture/Board Question/Agricultural-2023.pdf",
   "board_name": "বরিশাল",
   "board_year": 2023,
-  "verified_visual": false
+  "verified_visual": false,
+  "stimulus_image": "images/agriculture-lec-ch00-board-2023-231-stimulus.png"
  },
  {
   "id": "agriculture-lec-ch00-board-2023-232",
@@ -11976,7 +11989,8 @@
   "source_file": "1. SSC Common Subjects/8. SSC Aggriculture/Board Question/Agricultural-2023.pdf",
   "board_name": "দিনাজপুর",
   "board_year": 2023,
-  "verified_visual": false
+  "verified_visual": false,
+  "stimulus_image": "images/agriculture-lec-ch00-board-2023-262-stimulus.png"
  },
  {
   "id": "agriculture-lec-ch00-board-2023-263",
@@ -17690,7 +17704,8 @@
   "source_file": "1. SSC Common Subjects/8. SSC Aggriculture/Board Question/Agricultural-2024.pdf",
   "board_name": "কুমিল্লা",
   "board_year": 2024,
-  "verified_visual": false
+  "verified_visual": false,
+  "stimulus_image": "images/agriculture-lec-ch00-board-2024-093-stimulus.png"
  },
  {
   "id": "agriculture-lec-ch00-board-2024-094",
@@ -17750,7 +17765,8 @@
   "source_file": "1. SSC Common Subjects/8. SSC Aggriculture/Board Question/Agricultural-2024.pdf",
   "board_name": "কুমিল্লা",
   "board_year": 2024,
-  "verified_visual": false
+  "verified_visual": false,
+  "stimulus_image": "images/agriculture-lec-ch00-board-2024-094-stimulus.png"
  },
  {
   "id": "agriculture-lec-ch00-board-2024-095",
@@ -17925,7 +17941,8 @@
   "source_file": "1. SSC Common Subjects/8. SSC Aggriculture/Board Question/Agricultural-2024.pdf",
   "board_name": "কুমিল্লা",
   "board_year": 2024,
-  "verified_visual": false
+  "verified_visual": false,
+  "stimulus_image": "images/agriculture-lec-ch00-board-2024-097-stimulus.png"
  },
  {
   "id": "agriculture-lec-ch00-board-2024-098",
@@ -20875,7 +20892,8 @@
   "source_file": "1. SSC Common Subjects/8. SSC Aggriculture/Board Question/Agricultural-2024.pdf",
   "board_name": "চট্টগ্রাম",
   "board_year": 2024,
-  "verified_visual": false
+  "verified_visual": false,
+  "stimulus_image": "images/agriculture-lec-ch00-board-2024-162-stimulus.png"
  },
  {
   "id": "agriculture-lec-ch00-board-2024-163",
@@ -22229,7 +22247,8 @@
   "source_file": "1. SSC Common Subjects/8. SSC Aggriculture/Board Question/Agricultural-2024.pdf",
   "board_name": "সিলেট",
   "board_year": 2024,
-  "verified_visual": false
+  "verified_visual": false,
+  "stimulus_image": "images/agriculture-lec-ch00-board-2024-193-stimulus.png"
  },
  {
   "id": "agriculture-lec-ch00-board-2024-194",
@@ -23834,7 +23853,8 @@
   "source_file": "1. SSC Common Subjects/8. SSC Aggriculture/Board Question/Agricultural-2024.pdf",
   "board_name": "বরিশাল",
   "board_year": 2024,
-  "verified_visual": false
+  "verified_visual": false,
+  "stimulus_image": "images/agriculture-lec-ch00-board-2024-228-stimulus.png"
  },
  {
   "id": "agriculture-lec-ch00-board-2024-229",
@@ -26923,7 +26943,8 @@
   "source_file": "1. SSC Common Subjects/8. SSC Aggriculture/Board Question/Agricultural-2024.pdf",
   "board_name": "ময়মনসিংহ",
   "board_year": 2024,
-  "verified_visual": false
+  "verified_visual": false,
+  "stimulus_image": "images/agriculture-lec-ch00-board-2024-296-stimulus.png"
  },
  {
   "id": "agriculture-lec-ch00-board-2024-297",
@@ -27465,7 +27486,7 @@
   "question_number": 12,
   "stimulus": null,
   "options": null,
-  "answer_key": null,
+  "answer_key": "খ",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -27486,7 +27507,9 @@
   "source_file": "1. SSC Common Subjects/8. SSC Aggriculture/Board Question/Agriculture-2025.pdf",
   "board_name": "ঢাকা",
   "board_year": 2025,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "খ",
+  "stimulus_image": "images/agriculture-lec-ch00-board-2025-012-stimulus.png"
  },
  {
   "id": "agriculture-lec-ch00-board-2025-013",
@@ -28428,7 +28451,8 @@
   "source_file": "1. SSC Common Subjects/8. SSC Aggriculture/Board Question/Agriculture-2025.pdf",
   "board_name": "ঢাকা",
   "board_year": 2025,
-  "verified_visual": false
+  "verified_visual": false,
+  "stimulus_image": "images/agriculture-lec-ch00-board-2025-032-stimulus.png"
  },
  {
   "id": "agriculture-lec-ch00-board-2025-033",
@@ -29702,7 +29726,8 @@
   "source_file": "1. SSC Common Subjects/8. SSC Aggriculture/Board Question/Agriculture-2025.pdf",
   "board_name": "রাজশাহী",
   "board_year": 2025,
-  "verified_visual": false
+  "verified_visual": false,
+  "stimulus_image": "images/agriculture-lec-ch00-board-2025-062-stimulus.png"
  },
  {
   "id": "agriculture-lec-ch00-board-2025-063",
@@ -30778,7 +30803,7 @@
    "গ": "ii ওiii",
    "ঘ": "i, ii ওiii"
   },
-  "answer_key": null,
+  "answer_key": "ঘ",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -30799,7 +30824,9 @@
   "source_file": "1. SSC Common Subjects/8. SSC Aggriculture/Board Question/Agriculture-2025.pdf",
   "board_name": "কুমিল্লা",
   "board_year": 2025,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "ঘ",
+  "stimulus_image": "images/agriculture-lec-ch00-board-2025-088-stimulus.png"
  },
  {
   "id": "agriculture-lec-ch00-board-2025-089",
@@ -30817,7 +30844,7 @@
   "question_number": 23,
   "stimulus": null,
   "options": null,
-  "answer_key": null,
+  "answer_key": "ক",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -30838,7 +30865,9 @@
   "source_file": "1. SSC Common Subjects/8. SSC Aggriculture/Board Question/Agriculture-2025.pdf",
   "board_name": "কুমিল্লা",
   "board_year": 2025,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "ক",
+  "stimulus_image": "images/agriculture-lec-ch00-board-2025-088-stimulus.png"
  },
  {
   "id": "agriculture-lec-ch00-board-2025-090",
@@ -32646,7 +32675,8 @@
   "source_file": "1. SSC Common Subjects/8. SSC Aggriculture/Board Question/Agriculture-2025.pdf",
   "board_name": "যশোর",
   "board_year": 2025,
-  "verified_visual": false
+  "verified_visual": false,
+  "stimulus_image": "images/agriculture-lec-ch00-board-2025-128-stimulus.png"
  },
  {
   "id": "agriculture-lec-ch00-board-2025-129",
@@ -32761,7 +32791,8 @@
   "source_file": "1. SSC Common Subjects/8. SSC Aggriculture/Board Question/Agriculture-2025.pdf",
   "board_name": "যশোর",
   "board_year": 2025,
-  "verified_visual": false
+  "verified_visual": false,
+  "stimulus_image": "images/agriculture-lec-ch00-board-2025-130-stimulus.png"
  },
  {
   "id": "agriculture-lec-ch00-board-2025-131",
@@ -35415,7 +35446,8 @@
   "source_file": "1. SSC Common Subjects/8. SSC Aggriculture/Board Question/Agriculture-2025.pdf",
   "board_name": "সিলেট",
   "board_year": 2025,
-  "verified_visual": false
+  "verified_visual": false,
+  "stimulus_image": "images/agriculture-lec-ch00-board-2025-191-stimulus.png"
  },
  {
   "id": "agriculture-lec-ch00-board-2025-192",
@@ -35634,7 +35666,8 @@
   "source_file": "1. SSC Common Subjects/8. SSC Aggriculture/Board Question/Agriculture-2025.pdf",
   "board_name": "সিলেট",
   "board_year": 2025,
-  "verified_visual": false
+  "verified_visual": false,
+  "stimulus_image": "images/agriculture-lec-ch00-board-2025-195-stimulus.png"
  },
  {
   "id": "agriculture-lec-ch00-board-2025-196",
@@ -35754,7 +35787,8 @@
   "source_file": "1. SSC Common Subjects/8. SSC Aggriculture/Board Question/Agriculture-2025.pdf",
   "board_name": "সিলেট",
   "board_year": 2025,
-  "verified_visual": false
+  "verified_visual": false,
+  "stimulus_image": "images/agriculture-lec-ch00-board-2025-197-stimulus.png"
  },
  {
   "id": "agriculture-lec-ch00-board-2025-198",
@@ -37113,7 +37147,8 @@
   "source_file": "1. SSC Common Subjects/8. SSC Aggriculture/Board Question/Agriculture-2025.pdf",
   "board_name": "বরিশাল",
   "board_year": 2025,
-  "verified_visual": false
+  "verified_visual": false,
+  "stimulus_image": "images/agriculture-lec-ch00-board-2025-228-stimulus.png"
  },
  {
   "id": "agriculture-lec-ch00-board-2025-229",
@@ -37340,7 +37375,7 @@
    "গ": "১০০ ১২০ গ্রাম",
    "ঘ": "২০০ ২৪০ গ্রাম"
   },
-  "answer_key": null,
+  "answer_key": "ঘ",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -37361,7 +37396,9 @@
   "source_file": "1. SSC Common Subjects/8. SSC Aggriculture/Board Question/Agriculture-2025.pdf",
   "board_name": "দিনাজপুর",
   "board_year": 2025,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "ঘ",
+  "stimulus_image": "images/agriculture-lec-ch00-board-2025-233-stimulus.png"
  },
  {
   "id": "agriculture-lec-ch00-board-2025-234",
@@ -37711,7 +37748,7 @@
   "question_number": 11,
   "stimulus": null,
   "options": null,
-  "answer_key": null,
+  "answer_key": "ঘ",
   "answer_pointer": null,
   "guide_solution": "অপশনের কাঁচা লেখা (অক্ষর-চিহ্ন ছাড়া ছাপা): কাশি  হৃদরোগ  আমাশয়  ডায়াবেটিস  বীজের গুণগতমান ভালো থাকে",
   "explanation": null,
@@ -37732,7 +37769,9 @@
   "source_file": "1. SSC Common Subjects/8. SSC Aggriculture/Board Question/Agriculture-2025.pdf",
   "board_name": "দিনাজপুর",
   "board_year": 2025,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "ঘ",
+  "stimulus_image": "images/agriculture-lec-ch00-board-2025-242-stimulus.png"
  },
  {
   "id": "agriculture-lec-ch00-board-2025-243",
@@ -39982,7 +40021,8 @@
   "source_file": "1. SSC Common Subjects/8. SSC Aggriculture/Board Question/Agriculture-2025.pdf",
   "board_name": "ময়মনসিংহ",
   "board_year": 2025,
-  "verified_visual": false
+  "verified_visual": false,
+  "stimulus_image": "images/agriculture-lec-ch00-board-2025-293-stimulus.png"
  },
  {
   "id": "agriculture-lec-ch00-board-2025-294",
@@ -40261,7 +40301,8 @@
   "source_file": "1. SSC Common Subjects/8. SSC Aggriculture/Chapter Wise Sheet/Combined.doc",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "stimulus_image": "images/agriculture-lec-ch00-cq-001-stimulus.png"
  },
  {
   "id": "agriculture-lec-ch01-cq-016",
@@ -40321,7 +40362,8 @@
   "source_file": "1. SSC Common Subjects/8. SSC Aggriculture/Chapter Wise Sheet/chapter-1.doc",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "stimulus_image": "images/agriculture-lec-ch01-cq-016-stimulus.png"
  },
  {
   "id": "agriculture-lec-ch01-cq-019",
@@ -40900,7 +40942,8 @@
   "source_file": "1. SSC Common Subjects/8. SSC Aggriculture/Practical/09. Prectice Aggriculture IX.doc",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "question_image": "images/agriculture-lec-ch01-lecture-note-001.png"
  },
  {
   "id": "agriculture-lec-ch01-mcq-019",
@@ -41115,7 +41158,8 @@
   "source_file": "1. SSC Common Subjects/8. SSC Aggriculture/Chapter Wise Sheet/chapter-1.doc",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "stimulus_image": "images/agriculture-lec-ch01-mcq-348-stimulus.png"
  },
  {
   "id": "agriculture-lec-ch01-mcq-353",
@@ -41429,7 +41473,8 @@
   "source_file": "1. SSC Common Subjects/8. SSC Aggriculture/Chapter Wise Sheet/chapter-2.doc",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "stimulus_image": "images/agriculture-lec-ch02-cq-011-stimulus.png"
  },
  {
   "id": "agriculture-lec-ch02-cq-018",
@@ -42227,7 +42272,8 @@
   "source_file": "1. SSC Common Subjects/8. SSC Aggriculture/Practical/09. Prectice Aggriculture IX.doc",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "question_image": "images/agriculture-lec-ch02-lecture-note-002.png"
  },
  {
   "id": "agriculture-lec-ch02-lecture-note-003",
@@ -42266,7 +42312,8 @@
   "source_file": "1. SSC Common Subjects/8. SSC Aggriculture/Practical/09. Prectice Aggriculture IX.doc",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "question_image": "images/agriculture-lec-ch02-lecture-note-003.png"
  },
  {
   "id": "agriculture-lec-ch02-mcq-095",
@@ -42442,7 +42489,8 @@
   "source_file": "1. SSC Common Subjects/8. SSC Aggriculture/Chapter Wise Sheet/chapter-2.doc",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "stimulus_image": "images/agriculture-lec-ch02-mcq-207-stimulus.png"
  },
  {
   "id": "agriculture-lec-ch02-mcq-211",
@@ -42486,7 +42534,8 @@
   "source_file": "1. SSC Common Subjects/8. SSC Aggriculture/Chapter Wise Sheet/chapter-2.doc",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "stimulus_image": "images/agriculture-lec-ch02-mcq-211-stimulus.png"
  },
  {
   "id": "agriculture-lec-ch02-mcq-237",
@@ -43749,7 +43798,8 @@
   "source_file": "1. SSC Common Subjects/8. SSC Aggriculture/Chapter Wise Sheet/chapter-4.doc",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "stimulus_image": "images/agriculture-lec-ch04-cq-007-stimulus.png"
  },
  {
   "id": "agriculture-lec-ch04-cq-013",
@@ -44712,7 +44762,8 @@
   "source_file": "1. SSC Common Subjects/8. SSC Aggriculture/Chapter Wise Sheet/chapter-4.doc",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "stimulus_image": "images/agriculture-lec-ch04-mcq-456-stimulus.png"
  },
  {
   "id": "agriculture-lec-ch04-mcq-457",
@@ -44756,7 +44807,8 @@
   "source_file": "1. SSC Common Subjects/8. SSC Aggriculture/Chapter Wise Sheet/chapter-4.doc",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "stimulus_image": "images/agriculture-lec-ch04-mcq-456-stimulus.png"
  },
  {
   "id": "agriculture-lec-ch04-mcq-516",
@@ -45080,7 +45132,8 @@
   "source_file": "1. SSC Common Subjects/8. SSC Aggriculture/Chapter Wise Sheet/chapter-5.doc",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "stimulus_image": "images/agriculture-lec-ch05-cq-020-stimulus.png"
  },
  {
   "id": "agriculture-lec-ch05-cq-023",
@@ -45140,7 +45193,8 @@
   "source_file": "1. SSC Common Subjects/8. SSC Aggriculture/Chapter Wise Sheet/chapter-5.doc",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "stimulus_image": "images/agriculture-lec-ch05-cq-003-stimulus.png"
  },
  {
   "id": "agriculture-lec-ch05-cq-025",
@@ -45844,7 +45898,8 @@
   "source_file": "1. SSC Common Subjects/8. SSC Aggriculture/Chapter Wise Sheet/chapter-5.doc",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "stimulus_image": "images/agriculture-lec-ch05-mcq-108-stimulus.png"
  },
  {
   "id": "agriculture-lec-ch05-mcq-109",
@@ -45888,7 +45943,8 @@
   "source_file": "1. SSC Common Subjects/8. SSC Aggriculture/Chapter Wise Sheet/chapter-5.doc",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "stimulus_image": "images/agriculture-lec-ch05-mcq-108-stimulus.png"
  },
  {
   "id": "agriculture-lec-ch05-mcq-157",
@@ -45932,7 +45988,8 @@
   "source_file": "1. SSC Common Subjects/8. SSC Aggriculture/Chapter Wise Sheet/chapter-5.doc",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "stimulus_image": "images/agriculture-lec-ch05-mcq-157-stimulus.png"
  },
  {
   "id": "agriculture-lec-ch05-mcq-158",
@@ -45976,7 +46033,8 @@
   "source_file": "1. SSC Common Subjects/8. SSC Aggriculture/Chapter Wise Sheet/chapter-5.doc",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "stimulus_image": "images/agriculture-lec-ch05-mcq-157-stimulus.png"
  },
  {
   "id": "agriculture-lec-ch05-mcq-165",
@@ -46329,7 +46387,8 @@
   "source_file": "1. SSC Common Subjects/8. SSC Aggriculture/Chapter Wise Sheet/chapter-6.doc",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "stimulus_image": "images/agriculture-lec-ch06-cq-008-stimulus.png"
  },
  {
   "id": "agriculture-lec-ch06-cq-012",
@@ -46389,7 +46448,8 @@
   "source_file": "1. SSC Common Subjects/8. SSC Aggriculture/Chapter Wise Sheet/chapter-6.doc",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "stimulus_image": "images/agriculture-lec-ch06-cq-012-stimulus.png"
  },
  {
   "id": "agriculture-lec-ch06-cq-013",
@@ -46929,7 +46989,8 @@
   "source_file": "1. SSC Common Subjects/8. SSC Aggriculture/Chapter Wise Sheet/chapter-7.doc",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "stimulus_image": "images/agriculture-lec-ch07-cq-008-stimulus.png"
  },
  {
   "id": "agriculture-lec-ch07-cq-013",
@@ -46989,7 +47050,8 @@
   "source_file": "1. SSC Common Subjects/8. SSC Aggriculture/Chapter Wise Sheet/chapter-7.doc",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "stimulus_image": "images/agriculture-lec-ch07-cq-002-stimulus.png"
  },
  {
   "id": "agriculture-lec-ch07-cq-017",
@@ -50390,7 +50452,7 @@
    "গ": "মহাশোল",
    "ঘ": "সরপুঁটি"
   },
-  "answer_key": null,
+  "answer_key": "খ",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -50411,7 +50473,9 @@
   "source_file": "1. SSC Common Subjects/8. SSC Aggriculture/#SSC-2026/Agriculture-MCQ-6.pdf",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "খ",
+  "stimulus_image": "images/agriculture-lec-mt-2026-mcq-6-mcq-022-stimulus.png"
  },
  {
   "id": "agriculture-lec-mt-2026-mcq-6-mcq-023",
@@ -50455,7 +50519,8 @@
   "source_file": "1. SSC Common Subjects/8. SSC Aggriculture/#SSC-2026/Agriculture-MCQ-6.pdf",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "stimulus_image": "images/agriculture-lec-mt-2026-mcq-6-mcq-022-stimulus.png"
  },
  {
   "id": "agriculture-lec-mt-2026-mcq-7-mcq-001",
