@@ -79,7 +79,8 @@
   "source_file": "higher-math-board-satt",
   "board_name": "chattogram",
   "board_year": 2023,
-  "verified_visual": false
+  "verified_visual": false,
+  "stimulus_image": "images/higher-math-board-chattogram-2023-mcq-007-stimulus.png"
  },
  {
   "id": "higher-math-board-chattogram-2023-mcq-016",
