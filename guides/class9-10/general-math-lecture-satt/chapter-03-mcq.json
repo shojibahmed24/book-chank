@@ -357,13 +357,14 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "(a + b − c)² = কত?",
   "question_number": 8,
   "stimulus": null,
   "options": {
    "ক": "a2 + b2 + c2 − 2ab − 2bc − 2ca − a2 b2 = 4 Ges ab = 2 n‡j a2 + b2 Gi gvb",
    "গ": "2 2",
-   "ঘ": "1"
+   "ঘ": "1",
+   "খ": "a² + b² + c² + 2ab − 2bc − 2ca"
   },
   "answer_key": "খ",
   "answer_pointer": null,
@@ -488,13 +489,14 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "a − b = 4 এবং ab = 3 হলে (a + b)² = কত?",
   "question_number": 19,
   "stimulus": null,
   "options": {
    "ক": "18",
    "খ": "22 ● 28",
-   "ঘ": "32 উপরের তথ্যের আলোকে ২৪ ও ২৫ নং প্রশ্নের উত্তর দাও :"
+   "ঘ": "32 উপরের তথ্যের আলোকে ২৪ ও ২৫ নং প্রশ্নের উত্তর দাও :",
+   "গ": "28"
   },
   "answer_key": "গ",
   "answer_pointer": null,
@@ -1049,7 +1051,7 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "(2x + 7)² + 2(2x + 7)(2x − 7) + (2x − 7)² এর সরলীকৃত মান নিচের কোনটি? (মধ্যম)",
   "question_number": 43,
   "stimulus": null,
   "options": {
@@ -1058,7 +1060,7 @@
    "গ": "9x2 exRMvwYwZK ivwkঅভেদ a2 + 2ab + b2",
    "ঘ": "28x2 + 3"
   },
-  "answer_key": "খ",
+  "answer_key": "ক",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -1079,7 +1081,8 @@
   "source_file": "#NEW UPDATE LECTURE SHEET+CQ+MCQ/G Math Chapter-3/G Math Chapter-3 MCQ.docx",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "ক"
  },
  {
   "id": "general-math-lec-ch03-mcq-026",
@@ -1175,13 +1178,16 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "a² + 2ab + b²−এর মান নিচের কোনটি? (সহজ)",
   "question_number": 2,
   "stimulus": null,
   "options": {
-   "ঘ": "(a2 – b"
+   "ঘ": "(a2 – b",
+   "ক": "(a+b)²",
+   "খ": "(a−b)²",
+   "গ": "(a²+b²)"
   },
-  "answer_key": null,
+  "answer_key": "ক",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -1202,7 +1208,8 @@
   "source_file": "#NEW UPDATE LECTURE SHEET+CQ+MCQ/G Math Chapter-3/G Math Chapter-3 MCQ.docx",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "ক"
  },
  {
   "id": "general-math-lec-ch03-mcq-029",
@@ -1859,13 +1866,14 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "নিচের তথ্যগুলো লক্ষ কর: i. a + b = 9 এবং a − b = 3 হলে, 4ab = 72 ii. x + 1/x = 3 হলে, x² + 1/x² = 7 iii. a + b = √6 এবং a − b = √2 হলে, a² + b² = 4 — নিচের কোনটি সঠিক? (মধ্যম)",
   "question_number": 2,
   "stimulus": null,
   "options": {
    "ক": "i I ii",
    "খ": "ii I iii",
-   "গ": "i I iii = (5)2 − 13 = 25 − 13 = 12 ● i, ii I iii  ab + bc + ca a2 + b2 + c2 = 83 Ges ab + bc + ac = 71 n‡j 12"
+   "গ": "i I iii = (5)2 − 13 = 25 − 13 = 12 ● i, ii I iii  ab + bc + ca a2 + b2 + c2 = 83 Ges ab + bc + ac = 71 n‡j 12",
+   "ঘ": "i, ii ও iii"
   },
   "answer_key": "ঘ",
   "answer_pointer": null,
@@ -2381,13 +2389,14 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "x + y = 4 এবং xy = 2 হলে, x³ + y³ এর মান কত?",
   "question_number": 5,
   "stimulus": null,
   "options": {
    "ক": "64 ● 40",
    "গ": "32",
-   "ঘ": "18  1 2 x +  = 7; যেখানেx  0 1 1  x x + x3 − = ?"
+   "ঘ": "18  1 2 x +  = 7; যেখানেx  0 1 1  x x + x3 − = ?",
+   "খ": "40"
   },
   "answer_key": "খ",
   "answer_pointer": null,
@@ -2554,13 +2563,14 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "f(x) = x⁴ + 3x³ − x² − 4 হলে f(−1) = কত?",
   "question_number": 8,
   "stimulus": null,
   "options": {
    "ক": "−1",
    "খ": "−5 ● −7",
-   "ঘ": "−9 নিচের সমীকরণটি থেকে ১৬ ও ১৭ নং প্রশ্নের উত্তর দাও : a2 − 2 a + 1 = 0 − x = 5 + 2 6"
+   "ঘ": "−9 নিচের সমীকরণটি থেকে ১৬ ও ১৭ নং প্রশ্নের উত্তর দাও : a2 − 2 a + 1 = 0 − x = 5 + 2 6",
+   "গ": "−7"
   },
   "answer_key": "গ",
   "answer_pointer": null,
@@ -2768,15 +2778,16 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "a² + 2ab + b² = 4 হলে (a + b)³ = কত? (মধ্যম)",
   "question_number": 20,
   "stimulus": null,
   "options": {
    "ক": "2",
    "খ": "4",
-   "গ": "6 ● 8 x + y = 2, x2 + y2 = 4 n‡j, x3 + y3 Gi gvb KZ?"
+   "গ": "6 ● 8 x + y = 2, x2 + y2 = 4 n‡j, x3 + y3 Gi gvb KZ?",
+   "ঘ": "8"
   },
-  "answer_key": null,
+  "answer_key": "ঘ",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -2797,7 +2808,8 @@
   "source_file": "#NEW UPDATE LECTURE SHEET+CQ+MCQ/G Math Chapter-3/G Math Chapter-3 MCQ.docx",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "ঘ"
  },
  {
   "id": "general-math-lec-ch03-mcq-066",
@@ -3579,13 +3591,16 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "a³ + b³ =? (সহজ)",
   "question_number": 2,
   "stimulus": null,
   "options": {
-   "খ": "a + ("
+   "খ": "a + (",
+   "ক": "(a+b)(a²+ab+b²)",
+   "গ": "(a+b)(a+b)²",
+   "ঘ": "(a−b)(a−b)²"
   },
-  "answer_key": null,
+  "answer_key": "খ",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -3606,7 +3621,8 @@
   "source_file": "#NEW UPDATE LECTURE SHEET+CQ+MCQ/G Math Chapter-3/G Math Chapter-3 MCQ.docx",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "খ"
  },
  {
   "id": "general-math-lec-ch03-mcq-085",
@@ -4299,13 +4315,14 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "a + 1/a = 2 হলে a³ + 3a + 3/a + 1/a³ এর মান কত? (মধ্যম)",
   "question_number": 1,
   "stimulus": null,
   "options": {
    "ক": "4",
    "খ": "6 ● 8",
-   "ঘ": "9 ব্যাখ্যা :  0 = 0    বহুপদী সমাপ্তিসূচক বহুনিবার্চনি প্রশ্নোত্তর  a3 − 1 = 0 a3 = 1 ev, x – y – z = 0 n‡j−"
+   "ঘ": "9 ব্যাখ্যা :  0 = 0    বহুপদী সমাপ্তিসূচক বহুনিবার্চনি প্রশ্নোত্তর  a3 − 1 = 0 a3 = 1 ev, x – y – z = 0 n‡j−",
+   "গ": "8"
   },
   "answer_key": "গ",
   "answer_pointer": null,
@@ -4774,13 +4791,16 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "a² − 5a − 6 রাশিটির উৎপাদকে বিশ্লেষিত রূপ কোনটি?",
   "question_number": 1,
   "stimulus": null,
   "options": {
-   "ক": "(a −"
+   "ক": "(a −",
+   "খ": "(−a−3)(a+2)",
+   "গ": "(a−6)(a+1)",
+   "ঘ": "(a+6)(a−1)"
   },
-  "answer_key": null,
+  "answer_key": "গ",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -4801,7 +4821,8 @@
   "source_file": "#NEW UPDATE LECTURE SHEET+CQ+MCQ/G Math Chapter-3/G Math Chapter-3 MCQ.docx",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "গ"
  },
  {
   "id": "general-math-lec-ch03-mcq-113",
@@ -4815,13 +4836,16 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "a² − 5a − 6 রাশিটির উৎপাদকে বিশ্লেষিত রূপ কোনটি?",
   "question_number": 2,
   "stimulus": null,
   "options": {
-   "খ": "(− a −"
+   "খ": "(− a −",
+   "ক": "(a−3)(a+2)",
+   "গ": "(a−6)(a+1)",
+   "ঘ": "(a+6)(a−1)"
   },
-  "answer_key": null,
+  "answer_key": "গ",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -4842,7 +4866,8 @@
   "source_file": "#NEW UPDATE LECTURE SHEET+CQ+MCQ/G Math Chapter-3/G Math Chapter-3 MCQ.docx",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "গ"
  },
  {
   "id": "general-math-lec-ch03-mcq-114",
@@ -4979,13 +5004,16 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "x² − 5x + 6 এর উৎপাদক কোনটি?",
   "question_number": 3,
   "stimulus": null,
   "options": {
-   "ঘ": "(x +"
+   "ঘ": "(x +",
+   "ক": "(x+2)(x+3)",
+   "খ": "(x−3)(x−2)",
+   "গ": "(x+2)(x−3)"
   },
-  "answer_key": null,
+  "answer_key": "খ",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -5006,7 +5034,8 @@
   "source_file": "#NEW UPDATE LECTURE SHEET+CQ+MCQ/G Math Chapter-3/G Math Chapter-3 MCQ.docx",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "খ"
  },
  {
   "id": "general-math-lec-ch03-mcq-118",
@@ -5020,13 +5049,16 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "a² − 1 + 2b − b² এর উৎপাদক কত?",
   "question_number": 2,
   "stimulus": null,
   "options": {
-   "ক": "(a + b +"
+   "ক": "(a + b +",
+   "খ": "(a+b+1)(a+b−1)",
+   "গ": "(a+b+1)(a+b+2)",
+   "ঘ": "(a+b−1)(a−b+1)"
   },
-  "answer_key": null,
+  "answer_key": "ঘ",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -5047,7 +5079,8 @@
   "source_file": "#NEW UPDATE LECTURE SHEET+CQ+MCQ/G Math Chapter-3/G Math Chapter-3 MCQ.docx",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "ঘ"
  },
  {
   "id": "general-math-lec-ch03-mcq-119",
@@ -5061,13 +5094,16 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "a² − 1 + 2b − b² এর উৎপাদক কত?",
   "question_number": 1,
   "stimulus": null,
   "options": {
-   "খ": "(a + b +"
+   "খ": "(a + b +",
+   "ক": "(a+b+1)(a−b+1)",
+   "গ": "(a+b+1)(a+b+2)",
+   "ঘ": "(a+b−1)(a−b+1)"
   },
-  "answer_key": null,
+  "answer_key": "ঘ",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -5088,7 +5124,8 @@
   "source_file": "#NEW UPDATE LECTURE SHEET+CQ+MCQ/G Math Chapter-3/G Math Chapter-3 MCQ.docx",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "ঘ"
  },
  {
   "id": "general-math-lec-ch03-mcq-120",
@@ -5184,13 +5221,16 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "a² − 1 + 2b − b² এর উৎপাদক কত?",
   "question_number": 5,
   "stimulus": null,
   "options": {
-   "গ": "(a + b +"
+   "গ": "(a + b +",
+   "ক": "(a+b+1)(a−b+1)",
+   "খ": "(a+b+1)(a+b−1)",
+   "ঘ": "(a+b−1)(a−b+1)"
   },
-  "answer_key": null,
+  "answer_key": "ঘ",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -5211,7 +5251,8 @@
   "source_file": "#NEW UPDATE LECTURE SHEET+CQ+MCQ/G Math Chapter-3/G Math Chapter-3 MCQ.docx",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "ঘ"
  },
  {
   "id": "general-math-lec-ch03-mcq-123",
@@ -5266,13 +5307,16 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "a² − 19a − 20 এর উৎপাদকে বিশ্লেষণ কোনটি?",
   "question_number": 4,
   "stimulus": null,
   "options": {
-   "ঘ": "(a −"
+   "ঘ": "(a −",
+   "ক": "(a+1)(a−20)",
+   "খ": "(a+4)(a−5)",
+   "গ": "(a+5)(a−4)"
   },
-  "answer_key": null,
+  "answer_key": "ক",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -5293,7 +5337,8 @@
   "source_file": "#NEW UPDATE LECTURE SHEET+CQ+MCQ/G Math Chapter-3/G Math Chapter-3 MCQ.docx",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "ক"
  },
  {
   "id": "general-math-lec-ch03-mcq-125",
@@ -5350,13 +5395,16 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "y² + 5y − 6 এর উৎপাদকে বিশ্লেষিত রূপ কোনটি?",
   "question_number": 4,
   "stimulus": null,
   "options": {
-   "ক": "(y +"
+   "ক": "(y +",
+   "খ": "(y−3)(y+2)",
+   "গ": "(y+6)(y−1)",
+   "ঘ": "(y−6)(y+1)"
   },
-  "answer_key": null,
+  "answer_key": "গ",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -5377,7 +5425,8 @@
   "source_file": "#NEW UPDATE LECTURE SHEET+CQ+MCQ/G Math Chapter-3/G Math Chapter-3 MCQ.docx",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "গ"
  },
  {
   "id": "general-math-lec-ch03-mcq-127",
@@ -5391,13 +5440,16 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "y² + 5y − 6 এর উৎপাদকে বিশ্লেষিত রূপ কোনটি?",
   "question_number": 2,
   "stimulus": null,
   "options": {
-   "খ": "(y −"
+   "খ": "(y −",
+   "ক": "(y+3)(y−2)",
+   "গ": "(y+6)(y−1)",
+   "ঘ": "(y−6)(y+1)"
   },
-  "answer_key": null,
+  "answer_key": "গ",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -5418,7 +5470,8 @@
   "source_file": "#NEW UPDATE LECTURE SHEET+CQ+MCQ/G Math Chapter-3/G Math Chapter-3 MCQ.docx",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "গ"
  },
  {
   "id": "general-math-lec-ch03-mcq-128",
@@ -5432,13 +5485,16 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "y² + 5y − 6 এর উৎপাদকে বিশ্লেষিত রূপ কোনটি?",
   "question_number": 1,
   "stimulus": null,
   "options": {
-   "ঘ": "(y −"
+   "ঘ": "(y −",
+   "ক": "(y+3)(y−2)",
+   "খ": "(y−3)(y+2)",
+   "গ": "(y+6)(y−1)"
   },
-  "answer_key": null,
+  "answer_key": "গ",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -5459,7 +5515,8 @@
   "source_file": "#NEW UPDATE LECTURE SHEET+CQ+MCQ/G Math Chapter-3/G Math Chapter-3 MCQ.docx",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "গ"
  },
  {
   "id": "general-math-lec-ch03-mcq-129",
@@ -5724,13 +5781,16 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "নিচের কোনটি ab + a − 1 − b এর উৎপাদকে বিশ্লেষিত রূপ? (সহজ)",
   "question_number": 1,
   "stimulus": null,
   "options": {
-   "খ": "(b –"
+   "খ": "(b –",
+   "ক": "(a−1)(b+1)",
+   "গ": "(a−b)",
+   "ঘ": "(a−1)"
   },
-  "answer_key": null,
+  "answer_key": "ক",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -5751,7 +5811,8 @@
   "source_file": "#NEW UPDATE LECTURE SHEET+CQ+MCQ/G Math Chapter-3/G Math Chapter-3 MCQ.docx",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "ক"
  },
  {
   "id": "general-math-lec-ch03-mcq-136",
@@ -5765,13 +5826,16 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "নিচের কোনটি x⁴ + 5x² + 4 এর একটি উৎপাদক? (মধ্যম)",
   "question_number": 1,
   "stimulus": null,
   "options": {
-   "ক": "(x2 +"
+   "ক": "(x2 +",
+   "খ": "(x²+3)",
+   "গ": "(x²−2)",
+   "ঘ": "(x²+4)"
   },
-  "answer_key": null,
+  "answer_key": "ঘ",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -5792,7 +5856,8 @@
   "source_file": "#NEW UPDATE LECTURE SHEET+CQ+MCQ/G Math Chapter-3/G Math Chapter-3 MCQ.docx",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "ঘ"
  },
  {
   "id": "general-math-lec-ch03-mcq-137",
@@ -5806,13 +5871,16 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "নিচের কোনটি x⁴ + 5x² + 4 এর একটি উৎপাদক? (মধ্যম)",
   "question_number": 2,
   "stimulus": null,
   "options": {
-   "খ": "(x2 +"
+   "খ": "(x2 +",
+   "ক": "(x²+2)",
+   "গ": "(x²−2)",
+   "ঘ": "(x²+4)"
   },
-  "answer_key": null,
+  "answer_key": "ঘ",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -5833,7 +5901,8 @@
   "source_file": "#NEW UPDATE LECTURE SHEET+CQ+MCQ/G Math Chapter-3/G Math Chapter-3 MCQ.docx",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "ঘ"
  },
  {
   "id": "general-math-lec-ch03-mcq-138",
@@ -5847,14 +5916,16 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "নিচের কোনটি ab + a − 1 − b এর উৎপাদকে বিশ্লেষিত রূপ? (সহজ)",
   "question_number": 3,
   "stimulus": null,
   "options": {
    "গ": "(a – b)",
-   "ঘ": "(a –"
+   "ঘ": "(a –",
+   "ক": "(a−1)(b+1)",
+   "খ": "(b−1)(a−1)"
   },
-  "answer_key": null,
+  "answer_key": "ক",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -5875,7 +5946,8 @@
   "source_file": "#NEW UPDATE LECTURE SHEET+CQ+MCQ/G Math Chapter-3/G Math Chapter-3 MCQ.docx",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "ক"
  },
  {
   "id": "general-math-lec-ch03-mcq-139",
@@ -5889,13 +5961,16 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "নিচের কোনটি x⁴ + 5x² + 4 এর একটি উৎপাদক? (মধ্যম)",
   "question_number": 1,
   "stimulus": null,
   "options": {
-   "গ": "(x2 –"
+   "গ": "(x2 –",
+   "ক": "(x²+2)",
+   "খ": "(x²+3)",
+   "ঘ": "(x²+4)"
   },
-  "answer_key": null,
+  "answer_key": "ঘ",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -5916,7 +5991,8 @@
   "source_file": "#NEW UPDATE LECTURE SHEET+CQ+MCQ/G Math Chapter-3/G Math Chapter-3 MCQ.docx",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "ঘ"
  },
  {
   "id": "general-math-lec-ch03-mcq-140",
@@ -6258,15 +6334,16 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "9x² − 30xy + 25y² এর একটি উৎপাদক নিচের কোনটি? (মধ্যম)",
   "question_number": 3,
   "stimulus": null,
   "options": {
    "খ": "(3x + 5y) = (2x)2 + 22x3 + (3)2",
    "গ": "(5x − 3y) ঘ(5x + 3y) = (2x + 3)2 = (2x +",
-   "ঘ": "(3 − 2x) (ga¨g) ব্যাখ্যা : 4x2 + 12x + 9 ● (3x − 5y)"
+   "ঘ": "(3 − 2x) (ga¨g) ব্যাখ্যা : 4x2 + 12x + 9 ● (3x − 5y)",
+   "ক": "(3x−5y)"
   },
-  "answer_key": "খ",
+  "answer_key": "ক",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -6287,7 +6364,8 @@
   "source_file": "#NEW UPDATE LECTURE SHEET+CQ+MCQ/G Math Chapter-3/G Math Chapter-3 MCQ.docx",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "ক"
  },
  {
   "id": "general-math-lec-ch03-mcq-149",
@@ -6383,14 +6461,16 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "a⁴ + a² + 25 এর একটি উৎপাদক নিচের কোনটি? (মধ্যম)",
   "question_number": 2,
   "stimulus": null,
   "options": {
    "গ": "(a2 – 5a)",
-   "ঘ": "(a2 – 2a +"
+   "ঘ": "(a2 – 2a +",
+   "ক": "(a²−3a+5)",
+   "খ": "(a+2)"
   },
-  "answer_key": null,
+  "answer_key": "ক",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -6411,7 +6491,8 @@
   "source_file": "#NEW UPDATE LECTURE SHEET+CQ+MCQ/G Math Chapter-3/G Math Chapter-3 MCQ.docx",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "ক"
  },
  {
   "id": "general-math-lec-ch03-mcq-153",
@@ -6466,13 +6547,16 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "নিচের কোনটি t² − 7t − 18 এর একটি উৎপাদক? (মধ্যম)",
   "question_number": 1,
   "stimulus": null,
   "options": {
-   "খ": "(t +"
+   "খ": "(t +",
+   "ক": "(t−1)",
+   "গ": "(t−9)",
+   "ঘ": "(t+6)"
   },
-  "answer_key": null,
+  "answer_key": "গ",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -6493,7 +6577,8 @@
   "source_file": "#NEW UPDATE LECTURE SHEET+CQ+MCQ/G Math Chapter-3/G Math Chapter-3 MCQ.docx",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "গ"
  },
  {
   "id": "general-math-lec-ch03-mcq-155",
@@ -6671,13 +6756,16 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "2x⁴ + 16x এর উৎপাদকে বিশ্লেষণ নিচের কোনটি? (মধ্যম)",
   "question_number": 2,
   "stimulus": null,
   "options": {
-   "গ": "2x(x +"
+   "গ": "2x(x +",
+   "ক": "2x(x+2)(x²−2x+4)",
+   "খ": "2x(x−2)(x²+2x+4)",
+   "ঘ": "(x+2)(x²−2x+4)"
   },
-  "answer_key": null,
+  "answer_key": "ক",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -6698,7 +6786,8 @@
   "source_file": "#NEW UPDATE LECTURE SHEET+CQ+MCQ/G Math Chapter-3/G Math Chapter-3 MCQ.docx",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "ক"
  },
  {
   "id": "general-math-lec-ch03-mcq-160",
@@ -6999,13 +7088,16 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "x(x + 3)(x + 4)(x − 1) + 4 এর উৎপাদক নিচের কোনটি? (মধ্যম)",
   "question_number": 31,
   "stimulus": null,
   "options": {
-   "ক": "(x2 + 2x –"
+   "ক": "(x2 + 2x –",
+   "খ": "(x²+3x−2)²",
+   "গ": "(2x−1)",
+   "ঘ": "(3x²−4)"
   },
-  "answer_key": null,
+  "answer_key": "খ",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -7026,7 +7118,8 @@
   "source_file": "#NEW UPDATE LECTURE SHEET+CQ+MCQ/G Math Chapter-3/G Math Chapter-3 MCQ.docx",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "খ"
  },
  {
   "id": "general-math-lec-ch03-mcq-169",
@@ -7081,13 +7174,16 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "x(x + 3)(x + 4)(x − 1) + 4 এর উৎপাদক নিচের কোনটি? (মধ্যম)",
   "question_number": 1,
   "stimulus": null,
   "options": {
-   "গ": "(2x –"
+   "গ": "(2x –",
+   "ক": "(x²+2x−1)",
+   "খ": "(x²+3x−2)²",
+   "ঘ": "(3x²−4)"
   },
-  "answer_key": null,
+  "answer_key": "খ",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -7108,7 +7204,8 @@
   "source_file": "#NEW UPDATE LECTURE SHEET+CQ+MCQ/G Math Chapter-3/G Math Chapter-3 MCQ.docx",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "খ"
  },
  {
   "id": "general-math-lec-ch03-mcq-171",
@@ -7122,13 +7219,16 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "x(x + 3)(x + 4)(x − 1) + 4 এর উৎপাদক নিচের কোনটি? (মধ্যম)",
   "question_number": 1,
   "stimulus": null,
   "options": {
-   "ঘ": "(3x2 –"
+   "ঘ": "(3x2 –",
+   "ক": "(x²+2x−1)",
+   "খ": "(x²+3x−2)²",
+   "গ": "(2x−1)"
   },
-  "answer_key": null,
+  "answer_key": "খ",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -7149,7 +7249,8 @@
   "source_file": "#NEW UPDATE LECTURE SHEET+CQ+MCQ/G Math Chapter-3/G Math Chapter-3 MCQ.docx",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "খ"
  },
  {
   "id": "general-math-lec-ch03-mcq-172",
@@ -7369,14 +7470,16 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "(x + 5)(x − 9) − 15 এর উৎপাদকে বিশ্লেষিত রূপ নিচের কোনটি? (মধ্যম)",
   "question_number": 6,
   "stimulus": null,
   "options": {
    "গ": "−(x −",
-   "ঘ": "(5x + 4y)"
+   "ঘ": "(5x + 4y)",
+   "ক": "(x−10)(x−6)",
+   "খ": "(x−10)(x+6)"
   },
-  "answer_key": null,
+  "answer_key": "খ",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -7397,7 +7500,8 @@
   "source_file": "#NEW UPDATE LECTURE SHEET+CQ+MCQ/G Math Chapter-3/G Math Chapter-3 MCQ.docx",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "খ"
  },
  {
   "id": "general-math-lec-ch03-mcq-178",
@@ -7662,11 +7766,14 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "a³ + 5√5 এর একটি উৎপাদক নিচের কোনটি? (মধ্যম)",
   "question_number": 3,
   "stimulus": null,
   "options": {
-   "ক": "a2 + 5a + 25 ● a2 − 5a + 1 1 1 2 − 3x + 4 = 2 − 6x +"
+   "ক": "a2 + 5a + 25 ● a2 − 5a + 1 1 1 2 − 3x + 4 = 2 − 6x +",
+   "খ": "a²−√5a+5",
+   "গ": "a²−5√5a+25",
+   "ঘ": "a²+5√5a+25"
   },
   "answer_key": "খ",
   "answer_pointer": null,
@@ -7868,13 +7975,16 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "নিচের কোনটি 7p² − p − 8 এর একটি উৎপাদক? (মধ্যম)",
   "question_number": 1,
   "stimulus": null,
   "options": {
-   "খ": "(2p +"
+   "খ": "(2p +",
+   "ক": "(p+1)",
+   "গ": "(p−2)",
+   "ঘ": "(p−4)"
   },
-  "answer_key": null,
+  "answer_key": "ক",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -7895,7 +8005,8 @@
   "source_file": "#NEW UPDATE LECTURE SHEET+CQ+MCQ/G Math Chapter-3/G Math Chapter-3 MCQ.docx",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "ক"
  },
  {
   "id": "general-math-lec-ch03-mcq-190",
@@ -7950,13 +8061,16 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "নিচের কোনটি 7p² − p − 8 এর একটি উৎপাদক? (মধ্যম)",
   "question_number": 2,
   "stimulus": null,
   "options": {
-   "ঘ": "(p –"
+   "ঘ": "(p –",
+   "ক": "(p+1)",
+   "খ": "(2p+8)",
+   "গ": "(p−2)"
   },
-  "answer_key": null,
+  "answer_key": "ক",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -7977,7 +8091,8 @@
   "source_file": "#NEW UPDATE LECTURE SHEET+CQ+MCQ/G Math Chapter-3/G Math Chapter-3 MCQ.docx",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "ক"
  },
  {
   "id": "general-math-lec-ch03-mcq-192",
@@ -7991,14 +8106,16 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "নিচের কোনটি a³ − 9b³ + (a + b)³ এর একটি উৎপাদক? (মধ্যম)",
   "question_number": 8,
   "stimulus": null,
   "options": {
    "ক": "(a + b)",
-   "খ": "(a2 – ab + b"
+   "খ": "(a2 – ab + b",
+   "গ": "(a−b)",
+   "ঘ": "(a−4b)"
   },
-  "answer_key": null,
+  "answer_key": "গ",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -8019,7 +8136,8 @@
   "source_file": "#NEW UPDATE LECTURE SHEET+CQ+MCQ/G Math Chapter-3/G Math Chapter-3 MCQ.docx",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "গ"
  },
  {
   "id": "general-math-lec-ch03-mcq-193",
@@ -8074,13 +8192,16 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "a⁶ − 64 এর একটি উৎপাদক নিচের কোনটি? (মধ্যম)",
   "question_number": 2,
   "stimulus": null,
   "options": {
-   "খ": "(a2 +"
+   "খ": "(a2 +",
+   "ক": "(a+2)",
+   "গ": "(a²−2)",
+   "ঘ": "(a²+4)"
   },
-  "answer_key": null,
+  "answer_key": "ক",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -8101,7 +8222,8 @@
   "source_file": "#NEW UPDATE LECTURE SHEET+CQ+MCQ/G Math Chapter-3/G Math Chapter-3 MCQ.docx",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "ক"
  },
  {
   "id": "general-math-lec-ch03-mcq-195",
@@ -8115,13 +8237,16 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "a⁶ − 64 এর একটি উৎপাদক নিচের কোনটি? (মধ্যম)",
   "question_number": 43,
   "stimulus": null,
   "options": {
-   "গ": "(a2 −"
+   "গ": "(a2 −",
+   "ক": "(a+2)",
+   "খ": "(a²+2)",
+   "ঘ": "(a²+4)"
   },
-  "answer_key": null,
+  "answer_key": "ক",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -8142,7 +8267,8 @@
   "source_file": "#NEW UPDATE LECTURE SHEET+CQ+MCQ/G Math Chapter-3/G Math Chapter-3 MCQ.docx",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "ক"
  },
  {
   "id": "general-math-lec-ch03-mcq-196",
@@ -8156,13 +8282,16 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "a⁶ − 64 এর একটি উৎপাদক নিচের কোনটি? (মধ্যম)",
   "question_number": 2,
   "stimulus": null,
   "options": {
-   "ঘ": "(a2 +"
+   "ঘ": "(a2 +",
+   "ক": "(a+2)",
+   "খ": "(a²+2)",
+   "গ": "(a²−2)"
   },
-  "answer_key": null,
+  "answer_key": "ক",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -8183,7 +8312,8 @@
   "source_file": "#NEW UPDATE LECTURE SHEET+CQ+MCQ/G Math Chapter-3/G Math Chapter-3 MCQ.docx",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "ক"
  },
  {
   "id": "general-math-lec-ch03-mcq-197",
@@ -8197,13 +8327,16 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "2√2 x³ + 125 এর একটি উৎপাদক কোনটি? (কঠিন)",
   "question_number": 4,
   "stimulus": null,
   "options": {
-   "ক": "2x + 5 খ2x + 5● 2x + 5 x3 + 27 এর একটি উৎপাদক কোনটি? (ga¨g)"
+   "ক": "2x + 5 খ2x + 5● 2x + 5 x3 + 27 এর একটি উৎপাদক কোনটি? (ga¨g)",
+   "খ": "2x+5",
+   "গ": "√2x+5",
+   "ঘ": "2x²+5"
   },
-  "answer_key": "খ",
+  "answer_key": "গ",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -8224,7 +8357,8 @@
   "source_file": "#NEW UPDATE LECTURE SHEET+CQ+MCQ/G Math Chapter-3/G Math Chapter-3 MCQ.docx",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "গ"
  },
  {
   "id": "general-math-lec-ch03-mcq-198",
@@ -8238,15 +8372,16 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "x³ + 27 এর একটি উৎপাদক কোনটি? (মধ্যম)",
   "question_number": 38,
   "stimulus": null,
   "options": {
    "ক": "x − 3 ● x2 − 3x + 9 ব্যাখ্যা :2 2 x3 + 125 = ( 2x)3 + 53 = ( 2x +",
    "গ": "(x + 3)2",
-   "ঘ": "x + 9"
+   "ঘ": "x + 9",
+   "খ": "x²−3x+9"
   },
-  "answer_key": "গ",
+  "answer_key": "খ",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -8267,7 +8402,8 @@
   "source_file": "#NEW UPDATE LECTURE SHEET+CQ+MCQ/G Math Chapter-3/G Math Chapter-3 MCQ.docx",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "খ"
  },
  {
   "id": "general-math-lec-ch03-mcq-199",
@@ -8495,14 +8631,16 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "y² + 2y + 1 কে উৎপাদকে বিশ্লেষণ করলে হয়— (সহজ)",
   "question_number": 1,
-  "stimulus": null,
+  "stimulus": "ay + a − y² − 2y − 1",
   "options": {
    "ক": "y + 1 খy2 + 1",
-   "গ": "y2 − 1 ● (y + 1)2 নিচের কোনটি সঠিক? (ga¨g)"
+   "গ": "y2 − 1 ● (y + 1)2 নিচের কোনটি সঠিক? (ga¨g)",
+   "খ": "y²+1",
+   "ঘ": "(y+1)²"
   },
-  "answer_key": "গ",
+  "answer_key": "ঘ",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -8523,7 +8661,8 @@
   "source_file": "#NEW UPDATE LECTURE SHEET+CQ+MCQ/G Math Chapter-3/G Math Chapter-3 MCQ.docx",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "ঘ"
  },
  {
   "id": "general-math-lec-ch03-mcq-205",
@@ -8703,13 +8842,14 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "y = x হলে রাশিটির উৎপাদকে বিশ্লেষিত রূপ নিচের কোনটি? (মধ্যম)",
   "question_number": 2,
-  "stimulus": null,
+  "stimulus": "(a−1)x² + a²xy + (a+1)y²",
   "options": {
    "ক": "●",
    "গ": "গ(x + ax)(x − ax)",
-   "ঘ": "x3 + y) নিচের কোনটি(x6 –"
+   "ঘ": "x3 + y) নিচের কোনটি(x6 –",
+   "খ": "ax(ax+2x)"
   },
   "answer_key": "খ",
   "answer_pointer": null,
@@ -8746,13 +8886,16 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "নিচের কোনটি (x⁶ − 1) এর একটি উৎপাদক? (মধ্যম)",
   "question_number": 1,
-  "stimulus": null,
+  "stimulus": "x³−x, x⁵−x², x⁶−1",
   "options": {
-   "খ": "(x3 –"
+   "খ": "(x3 –",
+   "ক": "(x⁴+x²+1)",
+   "গ": "(x²+x+1)",
+   "ঘ": "(x⁴−x²+1)"
   },
-  "answer_key": null,
+  "answer_key": "ক",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -8773,7 +8916,8 @@
   "source_file": "#NEW UPDATE LECTURE SHEET+CQ+MCQ/G Math Chapter-3/G Math Chapter-3 MCQ.docx",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "ক"
  },
  {
   "id": "general-math-lec-ch03-mcq-213",
@@ -8828,13 +8972,16 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "নিচের কোনটি (x⁶ − 1) এর একটি উৎপাদক? (মধ্যম)",
   "question_number": 1,
-  "stimulus": null,
+  "stimulus": "x³−x, x⁵−x², x⁶−1",
   "options": {
-   "ঘ": "(x4 – x2 +"
+   "ঘ": "(x4 – x2 +",
+   "ক": "(x⁴+x²+1)",
+   "খ": "(x³−1)",
+   "গ": "(x²+x+1)"
   },
-  "answer_key": null,
+  "answer_key": "ক",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -8855,7 +9002,8 @@
   "source_file": "#NEW UPDATE LECTURE SHEET+CQ+MCQ/G Math Chapter-3/G Math Chapter-3 MCQ.docx",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "ক"
  },
  {
   "id": "general-math-lec-ch03-mcq-215",
@@ -8869,13 +9017,16 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "a⁶ − 64 এর একটি উৎপাদক— (মধ্যম)",
   "question_number": 2,
-  "stimulus": null,
+  "stimulus": "a⁶−64, a³−1/8, x²+x−20",
   "options": {
-   "খ": "(a +"
+   "খ": "(a +",
+   "ক": "(a+2)",
+   "গ": "(a+4)",
+   "ঘ": "(a+8)"
   },
-  "answer_key": null,
+  "answer_key": "ক",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -8896,7 +9047,8 @@
   "source_file": "#NEW UPDATE LECTURE SHEET+CQ+MCQ/G Math Chapter-3/G Math Chapter-3 MCQ.docx",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "ক"
  },
  {
   "id": "general-math-lec-ch03-mcq-216",
@@ -8951,13 +9103,16 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "a⁶ − 64 এর একটি উৎপাদক— (মধ্যম)",
   "question_number": 4,
-  "stimulus": null,
+  "stimulus": "a⁶−64, a³−1/8, x²+x−20",
   "options": {
-   "ঘ": "(a +"
+   "ঘ": "(a +",
+   "ক": "(a+2)",
+   "খ": "(a+5)",
+   "গ": "(a+4)"
   },
-  "answer_key": null,
+  "answer_key": "ক",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -8978,7 +9133,8 @@
   "source_file": "#NEW UPDATE LECTURE SHEET+CQ+MCQ/G Math Chapter-3/G Math Chapter-3 MCQ.docx",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "ক"
  },
  {
   "id": "general-math-lec-ch03-mcq-218",
@@ -9033,13 +9189,16 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "দ্বিতীয় রাশির একটি উৎপাদক— (মধ্যম)",
   "question_number": 1,
-  "stimulus": null,
+  "stimulus": "a⁶−64, a³−1/8, x²+x−20",
   "options": {
-   "খ": "(2a −"
+   "খ": "(2a −",
+   "ক": "(a−1)",
+   "গ": "(a−1/2)",
+   "ঘ": "(a+1/2)"
   },
-  "answer_key": null,
+  "answer_key": "গ",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -9060,7 +9219,8 @@
   "source_file": "#NEW UPDATE LECTURE SHEET+CQ+MCQ/G Math Chapter-3/G Math Chapter-3 MCQ.docx",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "গ"
  },
  {
   "id": "general-math-lec-ch03-mcq-220",
@@ -9238,13 +9398,16 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "y⁴ − 4y + 3 এর উৎপাদকে বিশ্লেষিত রূপ কোনটি?",
   "question_number": 3,
   "stimulus": null,
   "options": {
-   "ঘ": "(y +"
+   "ঘ": "(y +",
+   "ক": "(y−1)(y³+y²+y−3)",
+   "খ": "(y+1)(y³+y²+y−3)",
+   "গ": "(y−1)²(y²+2y+3)"
   },
-  "answer_key": null,
+  "answer_key": "গ",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -9265,7 +9428,8 @@
   "source_file": "#NEW UPDATE LECTURE SHEET+CQ+MCQ/G Math Chapter-3/G Math Chapter-3 MCQ.docx",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "গ"
  },
  {
   "id": "general-math-lec-ch03-mcq-226",
@@ -9321,13 +9485,16 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "x² + x − 20 এর উৎপাদক কোনটি?",
   "question_number": 4,
   "stimulus": null,
   "options": {
-   "গ": "(x −"
+   "গ": "(x −",
+   "ক": "(x+5)(x+4)",
+   "খ": "(x+5)(x−4)",
+   "ঘ": "(x+5)(x−2)"
   },
-  "answer_key": null,
+  "answer_key": "খ",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -9348,7 +9515,8 @@
   "source_file": "#NEW UPDATE LECTURE SHEET+CQ+MCQ/G Math Chapter-3/G Math Chapter-3 MCQ.docx",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "খ"
  },
  {
   "id": "general-math-lec-ch03-mcq-228",
@@ -9362,13 +9530,16 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "x² + x − 20 এর উৎপাদক কোনটি?",
   "question_number": 4,
   "stimulus": null,
   "options": {
-   "ঘ": "(x +"
+   "ঘ": "(x +",
+   "ক": "(x+5)(x+4)",
+   "খ": "(x+5)(x−4)",
+   "গ": "(x−5)(x+4)"
   },
-  "answer_key": null,
+  "answer_key": "খ",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -9389,7 +9560,8 @@
   "source_file": "#NEW UPDATE LECTURE SHEET+CQ+MCQ/G Math Chapter-3/G Math Chapter-3 MCQ.docx",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "খ"
  },
  {
   "id": "general-math-lec-ch03-mcq-229",
@@ -9444,13 +9616,16 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "উৎপাদকে বিশ্লেষণ কর: ab + a − b − 1",
   "question_number": 1,
   "stimulus": null,
   "options": {
-   "গ": "(b −"
+   "গ": "(b −",
+   "ক": "(b+1)(a+1)",
+   "খ": "(b+1)(a−1)",
+   "ঘ": "(b−1)(a−1)"
   },
-  "answer_key": null,
+  "answer_key": "খ",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -9471,7 +9646,8 @@
   "source_file": "#NEW UPDATE LECTURE SHEET+CQ+MCQ/G Math Chapter-3/G Math Chapter-3 MCQ.docx",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "খ"
  },
  {
   "id": "general-math-lec-ch03-mcq-231",
@@ -9485,13 +9661,16 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "উৎপাদকে বিশ্লেষণ কর: ab + a − b − 1",
   "question_number": 1,
   "stimulus": null,
   "options": {
-   "ঘ": "(b −"
+   "ঘ": "(b −",
+   "ক": "(b+1)(a+1)",
+   "খ": "(b+1)(a−1)",
+   "গ": "(b−1)(a+1)"
   },
-  "answer_key": null,
+  "answer_key": "খ",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -9512,7 +9691,8 @@
   "source_file": "#NEW UPDATE LECTURE SHEET+CQ+MCQ/G Math Chapter-3/G Math Chapter-3 MCQ.docx",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "খ"
  },
  {
   "id": "general-math-lec-ch03-mcq-232",
@@ -9567,13 +9747,16 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "2x² − 5x + 3 এর উৎপাদকে বিশ্লেষণ কোনটি?",
   "question_number": 1,
   "stimulus": null,
   "options": {
-   "ঘ": "(x −"
+   "ঘ": "(x −",
+   "ক": "(2x−3)(x+1)",
+   "খ": "(2x+3)(x+1)",
+   "গ": "(2x−3)(x−1)"
   },
-  "answer_key": null,
+  "answer_key": "গ",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -9594,7 +9777,8 @@
   "source_file": "#NEW UPDATE LECTURE SHEET+CQ+MCQ/G Math Chapter-3/G Math Chapter-3 MCQ.docx",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "গ"
  },
  {
   "id": "general-math-lec-ch03-mcq-234",
@@ -9649,13 +9833,16 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "a³ + a² + 1 এর উৎপাদকে বিশ্লেষিত রূপ কোনটি?",
   "question_number": 1,
   "stimulus": null,
   "options": {
-   "গ": "(a + 1)2(a + 1)2● (a +"
+   "গ": "(a + 1)2(a + 1)2● (a +",
+   "ক": "(a+1)(a+1)",
+   "খ": "(a+1)²(a+1)",
+   "ঘ": "(a+1)(a²+1)"
   },
-  "answer_key": "খ",
+  "answer_key": "ঘ",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -9676,7 +9863,8 @@
   "source_file": "#NEW UPDATE LECTURE SHEET+CQ+MCQ/G Math Chapter-3/G Math Chapter-3 MCQ.docx",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "ঘ"
  },
  {
   "id": "general-math-lec-ch03-mcq-236",
@@ -9774,13 +9962,16 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "x² + x − 56 কে উৎপাদকে বিশ্লেষণ করলে নিচের কোনটি হবে?",
   "question_number": 8,
   "stimulus": null,
   "options": {
-   "ঘ": "(x −"
+   "ঘ": "(x −",
+   "ক": "(x−7)(x+8)",
+   "খ": "(x−7)(x−8)",
+   "গ": "(x+7)(x+8)"
   },
-  "answer_key": null,
+  "answer_key": "ক",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -9801,7 +9992,8 @@
   "source_file": "#NEW UPDATE LECTURE SHEET+CQ+MCQ/G Math Chapter-3/G Math Chapter-3 MCQ.docx",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "ক"
  },
  {
   "id": "general-math-lec-ch03-mcq-240",
@@ -10493,13 +10685,16 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "যদি f(x) এর মাত্রা ধনাত্মক এবং a ≠ 0 হয়, তবে f(x) কে (ax + b) দ্বারা ভাগ করলে ভাগশেষ কত হয়? (মধ্যম)",
   "question_number": 3,
   "stimulus": null,
   "options": {
-   "খ": "ƒ("
+   "খ": "ƒ(",
+   "ক": "f(1/a)",
+   "গ": "f(−b/a)",
+   "ঘ": "f(ab)"
   },
-  "answer_key": null,
+  "answer_key": "গ",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -10520,7 +10715,8 @@
   "source_file": "#NEW UPDATE LECTURE SHEET+CQ+MCQ/G Math Chapter-3/G Math Chapter-3 MCQ.docx",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "গ"
  },
  {
   "id": "general-math-lec-ch03-mcq-257",
@@ -10534,13 +10730,16 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "f(x) এর একটি উৎপাদক (3x + 2) হলে নিচের কোনটির মান শূন্য হবে? (সহজ)",
   "question_number": 2,
   "stimulus": null,
   "options": {
-   "গ": "ƒ  ● ƒ  2   3  = 0 nq| ivwkwUi GKwU Drcv`K KZ? (mnR) m = KZ n‡j, 4m3 – 5m2 + 5m – 1 Gi gvb"
+   "গ": "ƒ  ● ƒ  2   3  = 0 nq| ivwkwUi GKwU Drcv`K KZ? (mnR) m = KZ n‡j, 4m3 – 5m2 + 5m – 1 Gi gvb",
+   "ক": "f(3)",
+   "খ": "f(2)",
+   "ঘ": "f(−2/3)"
   },
-  "answer_key": "খ",
+  "answer_key": "ঘ",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -10561,7 +10760,8 @@
   "source_file": "#NEW UPDATE LECTURE SHEET+CQ+MCQ/G Math Chapter-3/G Math Chapter-3 MCQ.docx",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "ঘ"
  },
  {
   "id": "general-math-lec-ch03-mcq-258",
@@ -11085,13 +11285,16 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "f(x) = 54x⁴ + 27x³a − 16x − 8a এবং f(−1/2 a) = 0 হলে, f(x) এর একটি উৎপাদক হবে? (মধ্যম)",
   "question_number": 2,
   "stimulus": null,
   "options": {
-   "ঘ": "(x +"
+   "ঘ": "(x +",
+   "ক": "2x−a",
+   "খ": "x+a",
+   "গ": "2x+a"
   },
-  "answer_key": null,
+  "answer_key": "গ",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -11112,7 +11315,8 @@
   "source_file": "#NEW UPDATE LECTURE SHEET+CQ+MCQ/G Math Chapter-3/G Math Chapter-3 MCQ.docx",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "গ"
  },
  {
   "id": "general-math-lec-ch03-mcq-272",
@@ -11167,13 +11371,14 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "f(−2) = কত? (সহজ)",
   "question_number": 5,
-  "stimulus": null,
+  "stimulus": "f(x) = 36x² − 8x − 15",
   "options": {
    "ক": "113 ● 145",
    "গ": "(a −",
-   "ঘ": "175"
+   "ঘ": "175",
+   "খ": "145"
   },
   "answer_key": "খ",
   "answer_pointer": null,
@@ -11210,13 +11415,16 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "f(x) কে উৎপাদক বিশ্লেষণ করলে নিচের কোনটি পাওয়া যাবে? (কঠিন)",
   "question_number": 5,
-  "stimulus": null,
+  "stimulus": "f(x) = 3a³ + 2a + 5",
   "options": {
-   "ঘ": "(a +"
+   "ঘ": "(a +",
+   "ক": "(a+5)(3a²−3a+5)",
+   "খ": "(a+1)(3a²−3a+5)",
+   "গ": "(a−1)(3a²−3+5)"
   },
-  "answer_key": null,
+  "answer_key": "খ",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -11237,7 +11445,8 @@
   "source_file": "#NEW UPDATE LECTURE SHEET+CQ+MCQ/G Math Chapter-3/G Math Chapter-3 MCQ.docx",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "খ"
  },
  {
   "id": "general-math-lec-ch03-mcq-275",
@@ -11294,13 +11503,14 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "x = কত হলে রাশিটির মান শূন্য হয়? (সহজ)",
   "question_number": 37,
-  "stimulus": null,
+  "stimulus": "x² + (3p²−2)x/p − 6",
   "options": {
    "ক": "2p",
    "খ": "3p ● –3p",
-   "ঘ": "p  − নিচের তথ্যের আলোকে ২৯৩১ নং প্রশ্নের উত্তর দাও :"
+   "ঘ": "p  − নিচের তথ্যের আলোকে ২৯৩১ নং প্রশ্নের উত্তর দাও :",
+   "গ": "−3p"
   },
   "answer_key": "গ",
   "answer_pointer": null,
@@ -11466,16 +11676,16 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "x এর কোন মানের জন্য প্রথম রাশির মান শূন্য হয়? (সহজ)",
   "question_number": 39,
-  "stimulus": null,
+  "stimulus": "x³−7xy²−6y³, (x−2y)²−y²",
   "options": {
    "ক": "y ● – y",
    "খ": "x − y ● x + y (mnR)",
    "গ": "2y",
    "ঘ": "– 3y  নিচের তথ্যের আলোকে ৩২ ও ৩৩ নং প্রশ্নের উত্তর দাও :"
   },
-  "answer_key": "গ",
+  "answer_key": "খ",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -11496,7 +11706,8 @@
   "source_file": "#NEW UPDATE LECTURE SHEET+CQ+MCQ/G Math Chapter-3/G Math Chapter-3 MCQ.docx",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "খ"
  },
  {
   "id": "general-math-lec-ch03-mcq-281",
@@ -11766,13 +11977,14 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "(ax − b), f(x) এর একটি উৎপাদক হবে যদি এবং কেবল যদি …… হয়।",
   "question_number": 46,
   "stimulus": null,
   "options": {
    "ক": "(b) = 0",
    "খ": "(a) = 0",
-   "গ": "a b   ●  b = 0 a = 0  a = a3 − 3a2b + 2b3 a = b  a 0"
+   "গ": "a b   ●  b = 0 a = 0  a = a3 − 3a2b + 2b3 a = b  a 0",
+   "ঘ": "f(b/a)=0"
   },
   "answer_key": "ঘ",
   "answer_pointer": null,
@@ -11852,13 +12064,16 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "f(a) = a³ − 3a²b + 2b³ এবং a = b বসালে f(a) = 0 হয়। রাশিটির একটি উৎপাদক কত?",
   "question_number": 3,
   "stimulus": null,
   "options": {
-   "খ": "("
+   "খ": "(",
+   "ক": "a−b",
+   "গ": "a+b",
+   "ঘ": "ab"
   },
-  "answer_key": null,
+  "answer_key": "খ",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -11879,7 +12094,8 @@
   "source_file": "#NEW UPDATE LECTURE SHEET+CQ+MCQ/G Math Chapter-3/G Math Chapter-3 MCQ.docx",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "খ"
  },
  {
   "id": "general-math-lec-ch03-mcq-291",
@@ -12103,7 +12319,7 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "লাভ-ক্ষতির ক্ষেত্রে— i. ক্রয়মূল্য − বিক্রয়মূল্য = ক্ষতি ii. বিক্রয়মূল্য − ক্রয়মূল্য = লাভ iii. লাভ বা ক্ষতি ক্রয়মূল্যের উপর নির্ভর করে — উপরের তথ্যের ভিত্তিতে কোনটি সঠিক?",
   "question_number": 1,
   "stimulus": null,
   "options": {
@@ -12112,7 +12328,7 @@
    "গ": "ii I iii ● i, ii I iii ● 24 UvKv",
    "ঘ": "6 UvKv নিচের তথ্যের আলোকে ৪ ও ৫ নং প্রশ্নের উত্তর দাও : লাভ - ÿতি বিষয়ক সূত্র : S = C(1 + r) এর ÿেত্রে evwl©K kZKiv 5 UvKv nv‡i 500 UvKvi 3 eQ‡ii−"
   },
-  "answer_key": null,
+  "answer_key": "ঘ",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -12133,7 +12349,8 @@
   "source_file": "#NEW UPDATE LECTURE SHEET+CQ+MCQ/G Math Chapter-3/G Math Chapter-3 MCQ.docx",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "ঘ"
  },
  {
   "id": "general-math-lec-ch03-mcq-297",
@@ -12705,7 +12922,7 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "শতকরা বার্ষিক 7 টাকা হার সরল মুনাফার 650 টাকার কত বছরের মুনাফা 273 টাকা? (মধ্যম)",
   "question_number": 25,
   "stimulus": null,
   "options": {
@@ -12714,7 +12931,7 @@
    "গ": "3 ● 6 100 7 = 50 UvKv| r = ব্যাখ্যা : 100, P = 650, I = 273, n = ? kZKiv evwl©K 450 UvKv nvi gybvdvq 450 UvKvi 4",
    "ঘ": "120 KZ eQ‡ii gybvdv 273 UvKv? (ga¨g) 5   ব্যাখ্যা : mij gybvdv,I = Pnr = 500 2"
   },
-  "answer_key": "খ",
+  "answer_key": "ঘ",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -12735,7 +12952,8 @@
   "source_file": "#NEW UPDATE LECTURE SHEET+CQ+MCQ/G Math Chapter-3/G Math Chapter-3 MCQ.docx",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "ঘ"
  },
  {
   "id": "general-math-lec-ch03-mcq-311",
@@ -13133,13 +13351,16 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "কলের মূল্য x% বৃদ্ধি পেলে মোট কলের মূল্য কত হবে? (মধ্যম)",
   "question_number": 1,
-  "stimulus": null,
+  "stimulus": "টেলিফোন কলের সংখ্যা n। প্রতি কলের মূল্য p এবং তার ভাড়া r টাকা।",
   "options": {
-   "ঘ": "pnx −  নিচের তথ্যের আলোকে ৩৫ ও ৩৬ নং প্রশ্নের উত্তর দাও :রাখলে এক বছর পরে মিজান স্যান্ডেল কিনতে গিয়ে দেখল স্যান্ডেলের মূল্য লেখা আছে"
+   "ঘ": "pnx −  নিচের তথ্যের আলোকে ৩৫ ও ৩৬ নং প্রশ্নের উত্তর দাও :রাখলে এক বছর পরে মিজান স্যান্ডেল কিনতে গিয়ে দেখল স্যান্ডেলের মূল্য লেখা আছে",
+   "ক": "pn(100+x)",
+   "খ": "pn(1+x/100)",
+   "গ": "pn(100x+1)"
   },
-  "answer_key": null,
+  "answer_key": "খ",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -13160,7 +13381,8 @@
   "source_file": "#NEW UPDATE LECTURE SHEET+CQ+MCQ/G Math Chapter-3/G Math Chapter-3 MCQ.docx",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "খ"
  },
  {
   "id": "general-math-lec-ch03-mcq-321",
@@ -13561,7 +13783,7 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "i. চক্রবৃদ্ধি মুনাফার ক্ষেত্রে সবৃদ্ধিমূল, C=P(1+nr) ii. 5% হারে 400 টাকা 6 বছরের সরল মুনাফা 120 টাকা iii. আসল = সবৃদ্ধিমূল − মুনাফা — উপরের তথ্যের ভিত্তিতে কোনটি সঠিক?",
   "question_number": 49,
   "stimulus": null,
   "options": {
@@ -14290,7 +14512,7 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "(2 +x)(3+x) এর মান কোনটি?",
   "question_number": 4,
   "stimulus": null,
   "options": {
@@ -14299,7 +14521,7 @@
    "গ": "6+x+x2",
    "ঘ": "x2+6 খa2 + 2ab + b2"
   },
-  "answer_key": null,
+  "answer_key": "ক",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -14320,7 +14542,8 @@
   "source_file": "Topicwise MCQ Sheet/Chapter-3.1.doc",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "ক"
  },
  {
   "id": "general-math-lec-ch03-mcq-348",
@@ -16613,15 +16836,16 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "m³– n³ –m(m²- n²) +m(m-n) এর একটি উৎপাদক কত?",
   "question_number": 2,
   "stimulus": null,
   "options": {
    "ক": "(m+n)",
    "খ": "m2 - n2",
-   "ঘ": "m2n2p2 (a2+b"
+   "ঘ": "m2n2p2 (a2+b",
+   "গ": "(m-n)"
   },
-  "answer_key": null,
+  "answer_key": "গ",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -16642,7 +16866,8 @@
   "source_file": "Topicwise MCQ Sheet/Chapter-3.3.doc",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "গ"
  },
  {
   "id": "general-math-lec-ch03-mcq-402",
@@ -16656,14 +16881,16 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "m³– n³ –m(m²- n²) +m(m-n) এর একটি উৎপাদক কত?",
   "question_number": 2,
   "stimulus": null,
   "options": {
    "গ": "(m-n)",
-   "ঘ": "(n- m)"
+   "ঘ": "(n- m)",
+   "ক": "(m+n)",
+   "খ": "m² - n²"
   },
-  "answer_key": null,
+  "answer_key": "গ",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -16684,7 +16911,8 @@
   "source_file": "Topicwise MCQ Sheet/Chapter-3.3.doc",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "গ"
  },
  {
   "id": "general-math-lec-ch03-mcq-403",
@@ -16782,15 +17010,16 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "(a−b)(a² + ab + b²) এর গুণফল কোনটি?",
   "question_number": 3,
   "stimulus": null,
   "options": {
    "খ": "(x- 3 ) (x2 - 3x +",
    "গ": "a2 – b2",
-   "ঘ": "a4 – b4"
+   "ঘ": "a4 – b4",
+   "ক": "a³ − b³"
   },
-  "answer_key": null,
+  "answer_key": "ক",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -16811,7 +17040,8 @@
   "source_file": "Topicwise MCQ Sheet/Chapter-3.3.doc",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "ক"
  },
  {
   "id": "general-math-lec-ch03-mcq-406",
@@ -16866,14 +17096,16 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "3a²b + 6ab² + 12a²b² = কত?",
   "question_number": 3,
   "stimulus": null,
   "options": {
    "ক": "3a2b+ 6ab2+ 12a2b2",
-   "ঘ": "(x + + 3 ) (x2 -2 3x"
+   "ঘ": "(x + + 3 ) (x2 -2 3x",
+   "খ": "3ab(a+2b + 4ab)",
+   "গ": "3(a²b+ 2ab² + 4a²b²)"
   },
-  "answer_key": null,
+  "answer_key": "খ",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -16894,7 +17126,8 @@
   "source_file": "Topicwise MCQ Sheet/Chapter-3.3.doc",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "খ"
  },
  {
   "id": "general-math-lec-ch03-mcq-408",
@@ -16908,13 +17141,16 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "3a²b + 6ab² + 12a²b² = কত?",
   "question_number": 3,
   "stimulus": null,
   "options": {
-   "খ": "3ab (a+2b + 4ab)"
+   "খ": "3ab (a+2b + 4ab)",
+   "ক": "3a²b + 6ab² + 12a²b²",
+   "গ": "3(a²b+ 2ab² + 4a²b²)",
+   "ঘ": "3b(a²+2a+4b²)"
   },
-  "answer_key": null,
+  "answer_key": "খ",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -16935,7 +17171,8 @@
   "source_file": "Topicwise MCQ Sheet/Chapter-3.3.doc",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "খ"
  },
  {
   "id": "general-math-lec-ch03-mcq-409",
@@ -16990,13 +17227,16 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "3a²b + 6ab² + 12a²b² = কত?",
   "question_number": 2,
   "stimulus": null,
   "options": {
-   "ঘ": "3b(a2+2a+4b"
+   "ঘ": "3b(a2+2a+4b",
+   "ক": "3a²b + 6ab² + 12a²b²",
+   "খ": "3ab(a+2b + 4ab)",
+   "গ": "3(a²b+ 2ab² + 4a²b²)"
   },
-  "answer_key": null,
+  "answer_key": "খ",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -17017,7 +17257,8 @@
   "source_file": "Topicwise MCQ Sheet/Chapter-3.3.doc",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "খ"
  },
  {
   "id": "general-math-lec-ch03-mcq-411",
@@ -17031,13 +17272,16 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "m⁴ – 8m = কত?",
   "question_number": 2,
   "stimulus": null,
   "options": {
-   "খ": "m(m-"
+   "খ": "m(m-",
+   "ক": "m(m-2) (m²+2m+2)",
+   "গ": "m(m-2) (m²+4m+4)",
+   "ঘ": "m(m-2) (m²+2m+4)"
   },
-  "answer_key": null,
+  "answer_key": "ঘ",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -17058,7 +17302,8 @@
   "source_file": "Topicwise MCQ Sheet/Chapter-3.3.doc",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "ঘ"
  },
  {
   "id": "general-math-lec-ch03-mcq-412",
@@ -17113,14 +17358,16 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "1 + a+b+ ab এর মান কোনটি?",
   "question_number": 4,
   "stimulus": null,
   "options": {
    "ক": "(1+a) (a+b)",
-   "খ": "(1+a) (1+b) ঘm(m-"
+   "খ": "(1+a) (1+b) ঘm(m-",
+   "গ": "(a+1) (b-1)",
+   "ঘ": "(1+ab) (1+b)"
   },
-  "answer_key": null,
+  "answer_key": "খ",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -17141,7 +17388,8 @@
   "source_file": "Topicwise MCQ Sheet/Chapter-3.3.doc",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "খ"
  },
  {
   "id": "general-math-lec-ch03-mcq-414",
@@ -17196,13 +17444,16 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "1 + a+b+ ab এর মান কোনটি?",
   "question_number": 1,
   "stimulus": null,
   "options": {
-   "ঘ": "(1+ab) (1+b) i. দুই বা ততোধিক রাশির গুণফলকে উৎপাদক বলা হয়"
+   "ঘ": "(1+ab) (1+b) i. দুই বা ততোধিক রাশির গুণফলকে উৎপাদক বলা হয়",
+   "ক": "(1+a) (a+b)",
+   "খ": "(1+a) (1+b)",
+   "গ": "(a+1) (b-1)"
   },
-  "answer_key": null,
+  "answer_key": "খ",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -17223,7 +17474,8 @@
   "source_file": "Topicwise MCQ Sheet/Chapter-3.3.doc",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "খ"
  },
  {
   "id": "general-math-lec-ch03-mcq-416",
@@ -17278,13 +17530,16 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "ab+ a-b-1 এর উৎপাদকে বিশ্লেষিত রূপ কোনটি?",
   "question_number": 1,
   "stimulus": null,
   "options": {
-   "খ": "(a+"
+   "খ": "(a+",
+   "ক": "(ab+1) (b-1)",
+   "গ": "(a+b)(b+1)",
+   "ঘ": "(a-1)(b+1)"
   },
-  "answer_key": null,
+  "answer_key": "ঘ",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -17305,7 +17560,8 @@
   "source_file": "Topicwise MCQ Sheet/Chapter-3.3.doc",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "ঘ"
  },
  {
   "id": "general-math-lec-ch03-mcq-418",
@@ -17360,13 +17616,16 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "ab+ a-b-1 এর উৎপাদকে বিশ্লেষিত রূপ কোনটি?",
   "question_number": 1,
   "stimulus": null,
   "options": {
-   "ঘ": "(a-"
+   "ঘ": "(a-",
+   "ক": "(ab+1) (b-1)",
+   "খ": "(a+1)(b-1)",
+   "গ": "(a+b)(b+1)"
   },
-  "answer_key": null,
+  "answer_key": "ঘ",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -17387,7 +17646,8 @@
   "source_file": "Topicwise MCQ Sheet/Chapter-3.3.doc",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "ঘ"
  },
  {
   "id": "general-math-lec-ch03-mcq-420",
@@ -17443,15 +17703,16 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "1 – 8a³ এর উৎপাদক কোনটি?",
   "question_number": 2,
   "stimulus": null,
   "options": {
    "খ": "(1+2a) (1-2a+4a",
    "গ": "i,iii",
-   "ঘ": "i,ii,iii"
+   "ঘ": "i,ii,iii",
+   "ক": "(1+2a) (1+2a + 4a²)"
   },
-  "answer_key": null,
+  "answer_key": "গ",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -17472,7 +17733,8 @@
   "source_file": "Topicwise MCQ Sheet/Chapter-3.3.doc",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "গ"
  },
  {
   "id": "general-math-lec-ch03-mcq-422",
@@ -17528,7 +17790,7 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "নিচের তথ্যগুলো লক্ষ্য কর: i. যদি একটি রাশি দুই বা ততোধিক রাশির গুণফলের হয় তবে শেষোক্ত রাশিগুলোর প্রত্যেকটিকে প্রথমোক্ত রাশির উৎপাদক বলে ii. a³ + 1/8 = 1/8(8a³ + 1) iii. ka + kb + kc = k(a+b+c) — উপরের তথ্যের ভিত্তিতে কোনটি সঠিক?",
   "question_number": 1,
   "stimulus": null,
   "options": {
@@ -17537,7 +17799,7 @@
    "গ": "i,iii",
    "ঘ": "i,ii,iii"
   },
-  "answer_key": null,
+  "answer_key": "ঘ",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -17558,7 +17820,8 @@
   "source_file": "Topicwise MCQ Sheet/Chapter-3.3.doc",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "ঘ"
  },
  {
   "id": "general-math-lec-ch03-mcq-424",
@@ -17654,13 +17917,16 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "নিচের তথ্যগুলো লক্ষ্য কর: i. 2x² – 8y² = 2(x=2y) (x-2y) ii. 1 – 8a³ = -(8a³-1) iii. a³ + b³ = (a+b) (a²-ab+b²) — উপরের তথ্যের ভিত্তিতে কোনটি সঠিক?",
   "question_number": 2,
   "stimulus": null,
   "options": {
-   "ঘ": "2 2 উপরের তথ্যের ভিত্তিতে কোনটি সঠিক? (x +5x+"
+   "ঘ": "2 2 উপরের তথ্যের ভিত্তিতে কোনটি সঠিক? (x +5x+",
+   "ক": "i, ii",
+   "খ": "i, ii",
+   "গ": "i, iii"
   },
-  "answer_key": null,
+  "answer_key": "ঘ",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -17681,7 +17947,8 @@
   "source_file": "Topicwise MCQ Sheet/Chapter-3.3.doc",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "ঘ"
  },
  {
   "id": "general-math-lec-ch03-mcq-428",
@@ -17987,15 +18254,16 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "a⁶-64 এর একটি উৎপাদক নিচের কোনটি?",
   "question_number": 2,
   "stimulus": null,
   "options": {
    "খ": "a2+2",
    "গ": "a2-2",
-   "ঘ": "a2 + 4"
+   "ঘ": "a2 + 4",
+   "ক": "(a+2)"
   },
-  "answer_key": null,
+  "answer_key": "ক",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -18016,7 +18284,8 @@
   "source_file": "Topicwise MCQ Sheet/Chapter-3.3.doc",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "ক"
  },
  {
   "id": "general-math-lec-ch03-mcq-436",
@@ -18071,13 +18340,16 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "x²-x-72 এর উৎপাদক নিচের কোনটি?",
   "question_number": 8,
   "stimulus": null,
   "options": {
-   "গ": "(x-"
+   "গ": "(x-",
+   "ক": "(9-x)(-x-8)",
+   "খ": "(x+9)(x-8)",
+   "ঘ": "(9-x)(x+8)"
   },
-  "answer_key": null,
+  "answer_key": "ক",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -18098,7 +18370,8 @@
   "source_file": "Topicwise MCQ Sheet/Chapter-3.3.doc",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "ক"
  },
  {
   "id": "general-math-lec-ch03-mcq-438",
@@ -18153,13 +18426,15 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "a³+27b³ নিচের কোনটি এর উৎপাদক?",
   "question_number": 2,
   "stimulus": null,
   "options": {
-   "খ": "(a+3b) (a2-3ab+9b"
+   "খ": "(a+3b) (a2-3ab+9b",
+   "ক": "(a+3b)(a²+3ab+9b²)",
+   "গ": "(a+3b)³"
   },
-  "answer_key": null,
+  "answer_key": "খ",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -18180,7 +18455,8 @@
   "source_file": "Topicwise MCQ Sheet/Chapter-3.3.doc",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "খ"
  },
  {
   "id": "general-math-lec-ch03-mcq-440",
@@ -18194,13 +18470,15 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "a³+27b³ নিচের কোনটি এর উৎপাদক?",
   "question_number": 2,
   "stimulus": null,
   "options": {
-   "গ": "(a+3b)3"
+   "গ": "(a+3b)3",
+   "ক": "(a+3b)(a²+3ab+9b²)",
+   "খ": "(a+3b) (a²-3ab+9b²)"
   },
-  "answer_key": null,
+  "answer_key": "খ",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -18221,7 +18499,8 @@
   "source_file": "Topicwise MCQ Sheet/Chapter-3.3.doc",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "খ"
  },
  {
   "id": "general-math-lec-ch03-mcq-441",
@@ -18235,14 +18514,16 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "ক যে কাজ x দিনে সম্পন্ন করতে পারে, খ সে কাজ 3x দিনে সম্পন্ন করতে পারে। একই সময়ে, ক, খ এর কত গুণ কাজ করে?",
   "question_number": 11,
   "stimulus": null,
   "options": {
    "ক": "(x-",
-   "খ": "সে কাজ কোনটি? 3x দিনে সম্পন্ন করতে পারে। একই সময়ে, ক,খ"
+   "খ": "সে কাজ কোনটি? 3x দিনে সম্পন্ন করতে পারে। একই সময়ে, ক,খ",
+   "গ": "3 গুণ",
+   "ঘ": "4 গুণ"
   },
-  "answer_key": null,
+  "answer_key": "গ",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -18263,7 +18544,8 @@
   "source_file": "Topicwise MCQ Sheet/Chapter-3.5.doc",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "গ"
  },
  {
   "id": "general-math-lec-ch03-mcq-442",
@@ -18277,13 +18559,16 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "x²−7x + 6 এর উৎপাদকে বিশ্লেষিত রূপ নিচের কোনটি?",
   "question_number": 3,
   "stimulus": null,
   "options": {
-   "খ": "(x-"
+   "খ": "(x-",
+   "ক": "(x−2)(x−3)",
+   "গ": "(x−1)(x−6)",
+   "ঘ": "(x+1)(x+6)"
   },
-  "answer_key": null,
+  "answer_key": "গ",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -18304,7 +18589,8 @@
   "source_file": "Topicwise MCQ Sheet/Chapter-3.5.doc",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "গ"
  },
  {
   "id": "general-math-lec-ch03-mcq-443",
@@ -18359,13 +18645,16 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "x²−7x + 6 এর উৎপাদকে বিশ্লেষিত রূপ নিচের কোনটি?",
   "question_number": 6,
   "stimulus": null,
   "options": {
-   "ঘ": "(x+"
+   "ঘ": "(x+",
+   "ক": "(x−2)(x−3)",
+   "খ": "(x−1)(x+8)",
+   "গ": "(x−1)(x−6)"
   },
-  "answer_key": null,
+  "answer_key": "গ",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -18386,7 +18675,8 @@
   "source_file": "Topicwise MCQ Sheet/Chapter-3.5.doc",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "গ"
  },
  {
   "id": "general-math-lec-ch03-mcq-445",
@@ -18914,13 +19204,16 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "x²− 5x+4 এর উৎপাদক কত?",
   "question_number": 4,
   "stimulus": null,
   "options": {
-   "খ": "(x+"
+   "খ": "(x+",
+   "ক": "(x−1),(x−4)",
+   "গ": "(x+2),(x−2)",
+   "ঘ": "(x−5),(x−1)"
   },
-  "answer_key": null,
+  "answer_key": "ক",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -18941,7 +19234,8 @@
   "source_file": "Topicwise MCQ Sheet/Chapter-3.5.doc",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "ক"
  },
  {
   "id": "general-math-lec-ch03-mcq-458",
@@ -18955,15 +19249,16 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "x% হার সরল মুনাফার p টাকা n বছরের জন্য বিনিয়োগ মুনাফার পরিমাণ I =?",
   "question_number": 4,
   "stimulus": null,
   "options": {
    "ক": "C(I+r)",
    "খ": "pnr",
-   "গ": "(x+"
+   "গ": "(x+",
+   "ঘ": "p(1+r)ⁿ"
   },
-  "answer_key": null,
+  "answer_key": "খ",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -18984,7 +19279,8 @@
   "source_file": "Topicwise MCQ Sheet/Chapter-3.5.doc",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "খ"
  },
  {
   "id": "general-math-lec-ch03-mcq-459",
@@ -18998,13 +19294,16 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "x²− 5x+4 এর উৎপাদক কত?",
   "question_number": 2,
   "stimulus": null,
   "options": {
-   "ঘ": "(x-"
+   "ঘ": "(x-",
+   "ক": "(x−1),(x−4)",
+   "খ": "(x+1),(x−4)",
+   "গ": "(x+2),(x−2)"
   },
-  "answer_key": null,
+  "answer_key": "ক",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -19025,7 +19324,8 @@
   "source_file": "Topicwise MCQ Sheet/Chapter-3.5.doc",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "ক"
  },
  {
   "id": "general-math-lec-ch03-mcq-460",
@@ -20369,15 +20669,16 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "a³ + b³ এর সঠিক মান কোনটি?",
   "question_number": 2,
   "stimulus": null,
   "options": {
    "খ": "(a+b)(a2+ab-b",
    "গ": "3",
-   "ঘ": "3 a - 9a a - 3a"
+   "ঘ": "3 a - 9a a - 3a",
+   "ক": "(a+b)(a²+ab+b²)"
   },
-  "answer_key": null,
+  "answer_key": "ঘ",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -20398,7 +20699,8 @@
   "source_file": "Topicwise MCQ Sheet/Chapter3.2.doc",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "ঘ"
  },
  {
   "id": "general-math-lec-ch03-mcq-492",
@@ -20494,14 +20796,16 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "x − 1/x = p হলে, x³ − 1/x³ = কত?",
   "question_number": 2,
   "stimulus": null,
   "options": {
    "ক": "p3- 3p",
-   "খ": "p3 + 3p"
+   "খ": "p3 + 3p",
+   "গ": "p³ + 2p",
+   "ঘ": "p³ − 6p"
   },
-  "answer_key": null,
+  "answer_key": "খ",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -20522,7 +20826,8 @@
   "source_file": "Topicwise MCQ Sheet/Chapter3.2.doc",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "খ"
  },
  {
   "id": "general-math-lec-ch03-mcq-495",
@@ -20879,13 +21184,16 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "(4+x)(3+x)(2+x) = কত?",
   "question_number": 2,
   "stimulus": null,
   "options": {
-   "গ": "24+26x+6x3+x3 (c-a) (c2+ ca+a"
+   "গ": "24+26x+6x3+x3 (c-a) (c2+ ca+a",
+   "ক": "24+30x+9x²+x³",
+   "খ": "24+ 24x+12x²+x³",
+   "ঘ": "24+26x + 9x²+x³"
   },
-  "answer_key": null,
+  "answer_key": "ঘ",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -20906,7 +21214,8 @@
   "source_file": "Topicwise MCQ Sheet/Chapter3.2.doc",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "ঘ"
  },
  {
   "id": "general-math-lec-ch03-mcq-504",
@@ -21990,13 +22299,16 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "6x² – 7x + 1 এর সঠিক উৎপাদকে বিশ্লেষিত রূপ কোনটি?",
   "question_number": 1,
   "stimulus": null,
   "options": {
-   "খ": "(6x-"
+   "খ": "(6x-",
+   "ক": "(6x−1)(x−1)",
+   "গ": "(6x+1)(x−1)",
+   "ঘ": "(3x−1)(2x−1)"
   },
-  "answer_key": null,
+  "answer_key": "ক",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -22017,7 +22329,8 @@
   "source_file": "Topicwise MCQ Sheet/chapter-3.4.doc",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "ক"
  },
  {
   "id": "general-math-lec-ch03-mcq-530",
@@ -22073,13 +22386,16 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "6x² – 7x + 1 এর সঠিক উৎপাদকে বিশ্লেষিত রূপ কোনটি?",
   "question_number": 1,
   "stimulus": null,
   "options": {
-   "ঘ": "(3x-"
+   "ঘ": "(3x-",
+   "ক": "(6x−1)(x−1)",
+   "খ": "(6x−1)(x+1)",
+   "গ": "(6x+1)(x−1)"
   },
-  "answer_key": null,
+  "answer_key": "ক",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -22100,7 +22416,8 @@
   "source_file": "Topicwise MCQ Sheet/chapter-3.4.doc",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "ক"
  },
  {
   "id": "general-math-lec-ch03-mcq-532",
@@ -22199,14 +22516,16 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "কোন বহুপদী f(x) কে (x−a) দ্বারা ভাগ করলে ভাগ শেষ কত হবে?",
   "question_number": 2,
   "stimulus": null,
   "options": {
    "ক": "f(x)",
-   "খ": "f(a) L (a-b) (a2 + 2ab-2b"
+   "খ": "f(a) L (a-b) (a2 + 2ab-2b",
+   "গ": "f(p)",
+   "ঘ": "f(q)"
   },
-  "answer_key": null,
+  "answer_key": "খ",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -22227,7 +22546,8 @@
   "source_file": "Topicwise MCQ Sheet/chapter-3.4.doc",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "খ"
  },
  {
   "id": "general-math-lec-ch03-mcq-535",
@@ -22241,14 +22561,16 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "a³− 3a²b + 2b³ এর সঠিক উৎপাদকে বিশ্লেষিত রূপ কোনটি?",
   "question_number": 2,
   "stimulus": null,
   "options": {
    "গ": "(a-b) (a2-2ab-2b",
-   "ঘ": "f(q)"
+   "ঘ": "f(q)",
+   "ক": "(a−b)(a²−2ab−2b²)",
+   "খ": "(a−b)(a²+2ab−2b²)"
   },
-  "answer_key": null,
+  "answer_key": "গ",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -22269,7 +22591,8 @@
   "source_file": "Topicwise MCQ Sheet/chapter-3.4.doc",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "গ"
  },
  {
   "id": "general-math-lec-ch03-mcq-536",
@@ -22324,14 +22647,16 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "f(x)= 2x⁴ + 3x² + 1 এটি কোন মাত্রিক বহুপদী?",
   "question_number": 2,
   "stimulus": null,
   "options": {
    "ক": "বহুমাত্রিক বহুপদী",
-   "খ": "দ্বিমাত্রিক বহুপদী"
+   "খ": "দ্বিমাত্রিক বহুপদী",
+   "গ": "ত্রিমাত্রিক বহুপদী",
+   "ঘ": "চতুর্মাত্রিক বহুপদী"
   },
-  "answer_key": null,
+  "answer_key": "ঘ",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -22352,7 +22677,8 @@
   "source_file": "Topicwise MCQ Sheet/chapter-3.4.doc",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "ঘ"
  },
  {
   "id": "general-math-lec-ch03-mcq-538",
@@ -22708,13 +23034,16 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "f(a) এর একটি উৎপাদক কোনটি?",
   "question_number": 5,
-  "stimulus": null,
+  "stimulus": "f(a) = a³ − 21a − 20",
   "options": {
-   "খ": "(a+"
+   "খ": "(a+",
+   "ক": "(a−1)(a−2)(a+5)",
+   "গ": "(a+1)(a+4)(a−5)",
+   "ঘ": "(a−1)(a−4)(a−5)"
   },
-  "answer_key": null,
+  "answer_key": "গ",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -22735,7 +23064,8 @@
   "source_file": "Topicwise MCQ Sheet/chapter-3.4.doc",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "গ"
  },
  {
   "id": "general-math-lec-ch03-mcq-547",
@@ -22791,13 +23121,16 @@
   "section": "lecture-mcq",
   "type": "mcq",
   "set_id": null,
-  "question_text": null,
+  "question_text": "f(a) এর একটি উৎপাদক কোনটি?",
   "question_number": 5,
-  "stimulus": null,
+  "stimulus": "f(a) = a³ − 21a − 20",
   "options": {
-   "ঘ": "(a-"
+   "ঘ": "(a-",
+   "ক": "(a−1)(a−2)(a+5)",
+   "খ": "(a+1)(a−4)(a+5)",
+   "গ": "(a+1)(a+4)(a−5)"
   },
-  "answer_key": null,
+  "answer_key": "গ",
   "answer_pointer": null,
   "guide_solution": null,
   "explanation": null,
@@ -22818,7 +23151,8 @@
   "source_file": "Topicwise MCQ Sheet/chapter-3.4.doc",
   "board_name": null,
   "board_year": null,
-  "verified_visual": false
+  "verified_visual": false,
+  "key_corrected": "গ"
  },
  {
   "id": "general-math-lec-ch03-mcq-549",
